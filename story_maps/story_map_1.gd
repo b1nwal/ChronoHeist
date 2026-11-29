@@ -187,7 +187,6 @@ func _on_extraction_reached() -> void:
 
 # adds new score
 func _on_score_added(points) -> void:
-	artifacts_collected += 1
 	score += points
 	hud.update_score(score)
 
@@ -207,6 +206,8 @@ func _on_round_timer_timeout() -> void:
 
 func _on_player_picked_up_artifact() -> void:
 	hud.show_artifact_waypoint = false
+	artifacts_collected += 1
+	_check_game_rules()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if game_over_sequence_started == true:
