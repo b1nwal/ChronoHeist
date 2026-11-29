@@ -1,0 +1,148 @@
+[gd_scene load_steps=5 format=3 uid="uid://c6p1hhp0g8mxb"]
+
+[ext_resource type="Script" uid="uid://c3xyxigeyi7jr" path="res://UI/ending_stats.gd" id="1_t3v2k"]
+[ext_resource type="Texture2D" uid="uid://dvqt844gqg1yo" path="res://assets/test_placeholders/heist_complete.png" id="2_xckf5"]
+[ext_resource type="FontFile" uid="uid://6ind2jrich3v" path="res://font/press_start_2P.ttf" id="3_xckf5"]
+[ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="4_6avri"]
+
+[node name="EndingStats" type="CanvasLayer"]
+layer = 2
+script = ExtResource("1_t3v2k")
+
+[node name="Node2D" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="Node2D"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.219608)
+
+[node name="BackgroundSplash" type="TextureRect" parent="Node2D"]
+modulate = Color(1, 1, 1, 0.137255)
+layout_mode = 0
+offset_left = 2.0
+offset_right = 1573.0
+offset_bottom = 1076.0
+texture = ExtResource("2_xckf5")
+
+[node name="Title" type="Label" parent="Node2D"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -848.0
+offset_top = -428.0
+offset_right = -42.0
+offset_bottom = -223.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("4_6avri")
+theme_override_font_sizes/font_size = 100
+text = "HEIST 
+        COMPLETE"
+
+[node name="TimeTaken" type="Label" parent="Node2D"]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 464.0
+offset_right = 721.0
+offset_bottom = 554.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "100:00.00"
+
+[node name="ArtifactsStolen" type="Label" parent="Node2D"]
+offset_left = 120.0
+offset_top = 576.0
+offset_right = 705.0
+offset_bottom = 666.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "100:00.00"
+
+[node name="LoopsDone" type="Label" parent="Node2D"]
+offset_left = 104.0
+offset_top = 688.0
+offset_right = 689.0
+offset_bottom = 778.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "100:00.00"
+
+[node name="AmountEarned" type="Label" parent="Node2D"]
+offset_left = 88.0
+offset_top = 800.0
+offset_right = 673.0
+offset_bottom = 890.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "100:00.00"
+
+[node name="Score" type="Label" parent="Node2D"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -111.0
+offset_top = -121.0
+offset_right = 145.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("4_6avri")
+theme_override_font_sizes/font_size = 1000
+text = "S+"
+
+[node name="Continue" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -920.0
+offset_top = 436.0
+offset_right = -316.0
+offset_bottom = 512.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("4_6avri")
+theme_override_font_sizes/font_size = 75
+text = "Press E to continue"
+horizontal_alignment = 1
+
+[node name="Flash" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
