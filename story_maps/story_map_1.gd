@@ -23,6 +23,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
+var artifacts_required : int = 2
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -30,6 +31,7 @@ func _ready() -> void:
 	randomize()
 	_initialize_spawns()
 	_new_round()
+	hud.update_quest_progress(artifacts_collected, artifacts_required)
 	player.set_extraction_open(false)
 
 # _process function. handles anything that requires checks over the course of the round
@@ -188,7 +190,9 @@ func _on_extraction_reached() -> void:
 # adds new score
 func _on_score_added(points) -> void:
 	score += points
+	artifacts_collected += 1
 	hud.update_score(score)
+	hud.update_quest_progress(artifacts_collected, artifacts_required)
 
 # if you are spotted run the game over function
 func _on_spotted(observer, target) -> void:
@@ -206,7 +210,6 @@ func _on_round_timer_timeout() -> void:
 
 func _on_player_picked_up_artifact() -> void:
 	hud.show_artifact_waypoint = false
-	artifacts_collected += 1
 	_check_game_rules()
 
 func _unhandled_input(event: InputEvent) -> void:

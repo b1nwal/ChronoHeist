@@ -106,6 +106,9 @@ func update_timer(time : float):
 func update_score(score : int):
 	score_label.text = str(score)
 
+func update_quest_progress(current : int, max : int):
+	$QuestLabel.text = str(current) + "/" + str(max)
+
 func update_objective(objective):
 	if objective == 1:
 		$ObjectiveLabel2.hide()
