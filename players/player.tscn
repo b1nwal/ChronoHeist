@@ -1,7 +1,7 @@
 [gd_scene load_steps=87 format=3 uid="uid://bw4aphjyapcqh"]
 
 [ext_resource type="Texture2D" uid="uid://dmo3p0nl7eyp4" path="res://assets/particles/particle_effects2.png" id="1_2ggna"]
-[ext_resource type="Material" uid="uid://dfdvexhb6pcdi" path="res://players/player_material.tres" id="1_8g4q3"]
+[ext_resource type="Material" uid="uid://dfdvexhb6pcdi" path="res://Players/player_material.tres" id="1_8g4q3"]
 [ext_resource type="Texture2D" uid="uid://cxxknilyn6av4" path="res://assets/Thief/thief_front1.png" id="1_fq5u1"]
 [ext_resource type="Texture2D" uid="uid://suloji8urlf5" path="res://assets/Thief/shadow.png" id="1_tintf"]
 [ext_resource type="Texture2D" uid="uid://d381ir0y2xegq" path="res://assets/Thief/thief_back2.png" id="3_tintf"]
@@ -49,7 +49,7 @@
 [ext_resource type="Texture2D" uid="uid://btgxu3gob28fi" path="res://assets/particles/particle_effects22.png" id="22_fjrxw"]
 [ext_resource type="Texture2D" uid="uid://377xapsjvqhv" path="res://assets/lights/flashlight.png" id="22_tintf"]
 [ext_resource type="Texture2D" uid="uid://ckpcqrutevedv" path="res://assets/particles/particle_effects23.png" id="23_g1a3d"]
-[ext_resource type="Script" uid="uid://b7j7ijdgqb8aa" path="res://players/playerSoundManager.gd" id="23_qhuue"]
+[ext_resource type="Script" uid="uid://b7j7ijdgqb8aa" path="res://Players/playerSoundManager.gd" id="23_qhuue"]
 [ext_resource type="Texture2D" uid="uid://dx28t6anrf2tp" path="res://assets/Thief/holding_artifact/thief_side_left_holding_small4.png" id="23_tqeue"]
 [ext_resource type="Texture2D" uid="uid://wkbp8j5ljqki" path="res://assets/particles/particle_effects24.png" id="24_owagp"]
 [ext_resource type="Texture2D" uid="uid://dxlabfdhcoicn" path="res://assets/Thief/holding_artifact/thief_side_left_holding_small5.png" id="24_ymt3s"]
@@ -78,8 +78,8 @@
 [ext_resource type="Texture2D" uid="uid://bftdmfims4ctr" path="res://assets/Thief/holding_artifact/thief_side_left_holding_small1.png" id="46_lvll6"]
 [ext_resource type="Texture2D" uid="uid://ccyx7hpdglfy4" path="res://assets/Thief/thief_side_right1.png" id="47_62rcy"]
 [ext_resource type="Texture2D" uid="uid://tdtfhymhdxbl" path="res://assets/Thief/holding_artifact/thief_side_right_holding_small1.png" id="48_elccj"]
-[ext_resource type="Script" uid="uid://3r1tlerdft6x" path="res://players/dash.gd" id="81_lvll6"]
-[ext_resource type="Script" uid="uid://d2ghvf2vpybrn" path="res://players/flash.gd" id="82_62rcy"]
+[ext_resource type="Script" uid="uid://3r1tlerdft6x" path="res://Players/dash.gd" id="81_lvll6"]
+[ext_resource type="Script" uid="uid://d2ghvf2vpybrn" path="res://Players/flash.gd" id="82_62rcy"]
 [ext_resource type="Texture2D" uid="uid://bhh7xq8r5o3fk" path="res://assets/hud_ui/e_button.png" id="83_indicator"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5gvhf"]
