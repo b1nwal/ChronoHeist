@@ -6,7 +6,6 @@ var cooldown : float
 var cooldown_left : float 
 var uses : int 
 
-
 @onready var player: Player = get_parent()
 
 func _process(delta):
