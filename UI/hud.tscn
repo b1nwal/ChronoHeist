@@ -162,16 +162,8 @@ text = "bruh"
 vertical_alignment = 2
 
 [node name="ArtifactWaypoint" type="Marker2D" parent="."]
+visible = false
 
 [node name="Sprite2D" type="Sprite2D" parent="ArtifactWaypoint"]
 scale = Vector2(4, 4)
 texture = ExtResource("13_8nmcf")
-
-[node name="ContinueButton" type="Label" parent="."]
-visible = false
-offset_left = 12.0
-offset_top = 1006.0
-offset_right = 462.0
-offset_bottom = 1065.0
-theme_override_font_sizes/font_size = 40
-text = "Press Enter to continue"

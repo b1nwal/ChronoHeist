@@ -9,6 +9,7 @@ var playerPast_scene := preload("uid://ds72i60gi80dp")
 @onready var spawn_nodes := $map/playerspawns
 @onready var portal := $Portal
 @onready var camera : Camera2D = $Player/MainCamera
+@onready var ending_stats : = $EndingStats
 
 var spawns : Array[Marker2D]
 var artifacts : Array[Artifact]
@@ -21,7 +22,6 @@ var score : int
 var game_over_sequence_started : bool = false
 var round_number : int = 0
 var white_flash : ColorRect = ColorRect.new()
-
 
 # initializes the game at the very beginning
 func _ready() -> void:
@@ -87,6 +87,7 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
+	ending_stats.pass_stats(100, 100, round_number - 1, score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()
