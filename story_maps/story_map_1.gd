@@ -24,6 +24,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
+var artifacts_required : int = 2
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -31,6 +32,7 @@ func _ready() -> void:
 	randomize()
 	_initialize_spawns()
 	_new_round()
+	hud.update_quest_progress(artifacts_collected, artifacts_required)
 	player.set_extraction_open(false)
 
 # _process function. handles anything that requires checks over the course of the round
@@ -50,19 +52,35 @@ func _new_round() -> void:
 	_create_player_path()
 	_set_physics_process(false)
 	_set_invincibility(true)
+	_display_round_start_hud()
+	player.set_extraction_point(extraction_node.position)
 	await get_tree().create_timer(3).timeout
 	_set_physics_process(true)
 	_check_game_rules()
 	player.animate_invicibility()
-	player.set_extraction_point(extraction_node.position)
+	hud.hide_ready()
 	round_timer.paused = false
+	
 
 #place spawns into array and pick a random one. round 1 starts at the extraction point.
 func _initialize_spawns():
 	for spawn in spawn_nodes.get_children():
 		spawns.append(spawn)
 	player_spawn = extraction_node.position
-	
+
+func _display_round_start_hud():
+	var artifacts_remaining = artifacts_required - artifacts_collected
+	if artifacts_remaining == artifacts_required:
+		hud.update_ready("Steal an artifact and escape through the portal")
+	elif artifacts_remaining > 0:
+		hud.update_ready("Steal " 
+			+ str(artifacts_remaining) 
+			+ " more artifacts\nto open extraction point.")
+	else:
+		hud.update_ready("Extraction point open. Leave when you are ready.")
+		
+	hud.show_ready()
+
 func _check_game_rules():
 	if artifacts_collected >= 2:
 		extraction_open = true
@@ -190,7 +208,9 @@ func _on_extraction_reached() -> void:
 # adds new score
 func _on_score_added(points) -> void:
 	score += points
+	artifacts_collected += 1
 	hud.update_score(score)
+	hud.update_quest_progress(artifacts_collected, artifacts_required)
 
 # if you are spotted run the game over function
 func _on_spotted(observer, target) -> void:
@@ -208,7 +228,6 @@ func _on_round_timer_timeout() -> void:
 
 func _on_player_picked_up_artifact() -> void:
 	hud.show_artifact_waypoint = false
-	artifacts_collected += 1
 	_check_game_rules()
 
 func _unhandled_input(event: InputEvent) -> void:
