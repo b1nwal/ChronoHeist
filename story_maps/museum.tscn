@@ -1,4 +1,4 @@
-[gd_scene load_steps=74 format=4 uid="uid://73uvuy0mfda4"]
+[gd_scene load_steps=122 format=4 uid="uid://73uvuy0mfda4"]
 
 [ext_resource type="Script" uid="uid://bnpho2bx12yg6" path="res://story_maps/story_map_1.gd" id="1_nk7de"]
 [ext_resource type="Texture2D" uid="uid://bepi6ltg0wa5t" path="res://assets/map_background/museum_tiles.png" id="2_66tvp"]
@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://b35eeeqh6pcs8" path="res://assets/map_background/map_layout_bg.png" id="7_wsqu0"]
 [ext_resource type="Texture2D" uid="uid://ce1lxecw57o4b" path="res://assets/artifacts/museum_artifacts/lobster_1.png" id="8_82f8w"]
 [ext_resource type="PackedScene" uid="uid://bgn2qmn7p2qxf" path="res://game_objects/artifact.tscn" id="8_vj008"]
-[ext_resource type="Script" path="res://UI/main_camera.gd" id="9_m5cqm"]
+[ext_resource type="Script" uid="uid://ciwpvo3i3t3w0" path="res://UI/main_camera.gd" id="9_m5cqm"]
 [ext_resource type="Texture2D" uid="uid://sr8qboy7fjwj" path="res://assets/artifacts/museum_artifacts/lobster_1_small.png" id="9_v408k"]
 [ext_resource type="Texture2D" uid="uid://ccusgtpetqcy0" path="res://assets/artifacts/museum_artifacts/bracelet_3.png" id="10_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://d2miw70vgbnxq" path="res://assets/artifacts/museum_artifacts/bust_1.png" id="10_xv65m"]
@@ -39,9 +39,9 @@
 [ext_resource type="Texture2D" uid="uid://cthl1b5nyp02j" path="res://assets/artifacts/museum_artifacts/shield_2.png" id="29_cjjvs"]
 [ext_resource type="Texture2D" uid="uid://dpc6gh8u545lu" path="res://assets/artifacts/museum_artifacts/book_2.png" id="29_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://bq2bb6ctxg5do" path="res://assets/artifacts/museum_artifacts/pot_4.png" id="29_svc6p"]
-[ext_resource type="PackedScene" uid="uid://bw4aphjyapcqh" path="res://Players/player.tscn" id="29_v4yan"]
+[ext_resource type="PackedScene" uid="uid://bw4aphjyapcqh" path="res://players/player.tscn" id="29_v4yan"]
 [ext_resource type="Texture2D" uid="uid://brevly4ho4vwj" path="res://assets/artifacts/museum_artifacts/statue_1.png" id="30_3xgb7"]
-[ext_resource type="Script" uid="uid://dn1d50r54uxxv" path="res://Players/player.gd" id="30_5jojn"]
+[ext_resource type="Script" uid="uid://dn1d50r54uxxv" path="res://players/player.gd" id="30_5jojn"]
 [ext_resource type="Texture2D" uid="uid://betuv87te8yis" path="res://assets/artifacts/museum_artifacts/book_4.png" id="30_k6pln"]
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="31_0dqsq"]
 [ext_resource type="Texture2D" uid="uid://deghs2awyi2h3" path="res://assets/artifacts/museum_artifacts/statue_1_small.png" id="31_gta2w"]
@@ -58,6 +58,7 @@
 [ext_resource type="Texture2D" uid="uid://cyehomlvxschh" path="res://assets/artifacts/museum_artifacts/painting_3.png" id="38_fjtc5"]
 [ext_resource type="Texture2D" uid="uid://b26x6a5okj4y2" path="res://assets/artifacts/museum_artifacts/painting_4.png" id="39_8o3kn"]
 [ext_resource type="Texture2D" uid="uid://x04itxu33a4x" path="res://assets/artifacts/museum_artifacts/crystal_2.png" id="43_qvm3c"]
+[ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="59_2e6a2"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_66tvp"]
 polygon = PackedVector2Array(-16, 7.88611, 16, 8.23661, 16, 16, -16, 16)
@@ -921,6 +922,8 @@ script = ExtResource("9_m5cqm")
 [node name="Portal" parent="." instance=ExtResource("31_0dqsq")]
 
 [node name="HUD" parent="." instance=ExtResource("32_rdqbw")]
+
+[node name="EndingStats" parent="." instance=ExtResource("59_2e6a2")]
 
 [connection signal="exit_point_reached" from="Player" to="." method="_on_exit_reached"]
 [connection signal="extraction_point_reached" from="Player" to="." method="_on_extraction_reached"]

@@ -21,6 +21,7 @@ var portal_position : Vector2
 var score : int
 var game_over_sequence_started : bool = false
 var round_number : int = 0
+var artifacts_collected : int = 0
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -189,6 +190,7 @@ func _on_exit_reached() -> void:
 # adds new score
 func _on_score_added(points) -> void:
 	score += points
+	artifacts_collected += 1
 	hud.update_score(score)
 
 # if you are spotted run the game over function
