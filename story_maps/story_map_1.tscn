@@ -1,4 +1,4 @@
-[gd_scene load_steps=200 format=4 uid="uid://bwh81e3ht8tv0"]
+[gd_scene load_steps=201 format=4 uid="uid://bwh81e3ht8tv0"]
 
 [ext_resource type="Script" uid="uid://bnpho2bx12yg6" path="res://story_maps/story_map_1.gd" id="1_adlde"]
 [ext_resource type="Texture2D" uid="uid://qosfyoqaho0b" path="res://assets/map_background/wall_floor_tile.png" id="2_icdb2"]
@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="31_7yyk3"]
 [ext_resource type="PackedScene" uid="uid://d0pl01us022js" path="res://UI/main_camera.tscn" id="31_icdb2"]
 [ext_resource type="PackedScene" uid="uid://ble0wamj0w0l0" path="res://UI/hud.tscn" id="32_i31ij"]
+[ext_resource type="PackedScene" uid="uid://c6p1hhp0g8mxb" path="res://UI/ending_stats.tscn" id="34_bnjgy"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_wimf0"]
 
@@ -2059,6 +2060,8 @@ position = Vector2(-2176, -1944)
 [node name="Portal" parent="." instance=ExtResource("31_7yyk3")]
 
 [node name="HUD" parent="." instance=ExtResource("32_i31ij")]
+
+[node name="EndingStats" parent="." instance=ExtResource("34_bnjgy")]
 
 [connection signal="timeout" from="map/RoundTimer" to="." method="_on_round_timer_timeout"]
 [connection signal="exit_point_reached" from="Player" to="." method="_on_exit_reached"]
