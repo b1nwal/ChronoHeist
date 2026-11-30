@@ -22,8 +22,6 @@ var score : int
 var game_over_sequence_started : bool = false
 var round_number : int = 0
 var white_flash : ColorRect = ColorRect.new()
-var artifacts_stolen : int = 0
-
 
 # initializes the game at the very beginning
 func _ready() -> void:
@@ -90,7 +88,7 @@ func _game_over():
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
 	ending_stats.show()
-	ending_stats.pass_stats(100, artifacts_stolen, round_number, score)
+	ending_stats.pass_stats(100, 100, round_number, score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()
@@ -192,7 +190,6 @@ func _on_exit_reached() -> void:
 # adds new score
 func _on_score_added(points) -> void:
 	score += points
-	artifacts_stolen += 1
 	hud.update_score(score)
 
 # if you are spotted run the game over function

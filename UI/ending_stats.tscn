@@ -1,7 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://c6p1hhp0g8mxb"]
+[gd_scene load_steps=6 format=3 uid="uid://c6p1hhp0g8mxb"]
 
 [ext_resource type="Script" uid="uid://c3xyxigeyi7jr" path="res://UI/ending_stats.gd" id="1_t3v2k"]
 [ext_resource type="Texture2D" uid="uid://dvqt844gqg1yo" path="res://assets/test_placeholders/heist_complete.png" id="2_xckf5"]
+[ext_resource type="Texture2D" uid="uid://41tw2wtrxu4y" path="res://assets/test_placeholders/heist_complete_items.png" id="2_xww0l"]
 [ext_resource type="FontFile" uid="uid://6ind2jrich3v" path="res://font/press_start_2P.ttf" id="3_xckf5"]
 [ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="4_6avri"]
 
@@ -9,26 +10,35 @@
 layer = 2
 script = ExtResource("1_t3v2k")
 
-[node name="Node2D" type="Control" parent="."]
-visible = false
-layout_mode = 3
+[node name="Dim" type="ColorRect" parent="."]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0, 0, 0, 0)
 
-[node name="Dim" type="ColorRect" parent="Node2D"]
+[node name="Node2D" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1080.0
+offset_bottom = -1080.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundElements" type="TextureRect" parent="Node2D"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 0.219608)
+texture = ExtResource("2_xww0l")
 
 [node name="BackgroundSplash" type="TextureRect" parent="Node2D"]
-modulate = Color(1, 1, 1, 0.137255)
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 offset_left = 2.0
 offset_right = 1573.0
@@ -65,7 +75,17 @@ theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_xckf5")
 theme_override_font_sizes/font_size = 65
-text = "100:00.00"
+text = "00000"
+
+[node name="Label" type="Label" parent="Node2D/TimeTaken"]
+offset_left = 320.0
+offset_right = 905.0
+offset_bottom = 90.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "Time"
 
 [node name="ArtifactsStolen" type="Label" parent="Node2D"]
 offset_left = 120.0
@@ -76,7 +96,17 @@ theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_xckf5")
 theme_override_font_sizes/font_size = 65
-text = "100:00.00"
+text = "00000"
+
+[node name="Label" type="Label" parent="Node2D/ArtifactsStolen"]
+offset_left = 328.0
+offset_right = 913.0
+offset_bottom = 90.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "Stolen"
 
 [node name="LoopsDone" type="Label" parent="Node2D"]
 offset_left = 104.0
@@ -87,7 +117,17 @@ theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_xckf5")
 theme_override_font_sizes/font_size = 65
-text = "100:00.00"
+text = "00000"
+
+[node name="Label" type="Label" parent="Node2D/LoopsDone"]
+offset_left = 320.0
+offset_right = 905.0
+offset_bottom = 90.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "Loops"
 
 [node name="AmountEarned" type="Label" parent="Node2D"]
 offset_left = 88.0
@@ -98,7 +138,18 @@ theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_xckf5")
 theme_override_font_sizes/font_size = 65
-text = "100:00.00"
+text = "00000"
+
+[node name="Label" type="Label" parent="Node2D/AmountEarned"]
+offset_left = 328.0
+offset_right = 913.0
+offset_bottom = 133.0
+theme_override_colors/font_outline_color = Color(0.0627451, 0.207843, 0.458824, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_xckf5")
+theme_override_font_sizes/font_size = 65
+text = "Earned
+"
 
 [node name="Score" type="Label" parent="Node2D"]
 visible = false
