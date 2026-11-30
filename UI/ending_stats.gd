@@ -47,6 +47,7 @@ func _input(event: InputEvent) -> void:
 
 #take in all the values
 func pass_stats(t, a, l, e):
+	show()
 	stat_screen_displayed = true
 	time = t
 	art = a
