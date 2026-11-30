@@ -51,19 +51,35 @@ func _new_round() -> void:
 	_create_player_path()
 	_set_physics_process(false)
 	_set_invincibility(true)
+	_display_round_start_hud()
+	player.set_extraction_point(extraction_node.position)
 	await get_tree().create_timer(3).timeout
 	_set_physics_process(true)
 	_check_game_rules()
 	player.animate_invicibility()
-	player.set_extraction_point(extraction_node.position)
+	hud.hide_ready()
 	round_timer.paused = false
+	
 
 #place spawns into array and pick a random one. round 1 starts at the extraction point.
 func _initialize_spawns():
 	for spawn in spawn_nodes.get_children():
 		spawns.append(spawn)
 	player_spawn = extraction_node.position
-	
+
+func _display_round_start_hud():
+	var artifacts_remaining = artifacts_required - artifacts_collected
+	if artifacts_remaining == artifacts_required:
+		hud.update_ready("Steal an artifact and escape through the portal")
+	elif artifacts_remaining > 0:
+		hud.update_ready("Steal " 
+			+ str(artifacts_remaining) 
+			+ " more artifacts\nto open extraction point.")
+	else:
+		hud.update_ready("Extraction point open. Leave when you are ready.")
+		
+	hud.show_ready()
+
 func _check_game_rules():
 	if artifacts_collected >= 2:
 		extraction_open = true

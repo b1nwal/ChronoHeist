@@ -76,23 +76,26 @@ func _artifact_waypointer():
 func set_artifact_waypoint(pos : Vector2) -> void:
 	artifact_waypoint_target = pos + Vector2(0, -96)
 	
-
-
+func show_ready():
+	$MainMiddleLabel.show()
+	
+func hide_ready():
+	$MainMiddleLabel.hide()
 
 func update_ready(message):
-	main_middle_label.text = message
-	if message.contains("Space"):
-		$CountDownLabel.add_theme_font_size_override("font_size", 100)
-		$CountDownLabel.add_theme_color_override("font_color", Color(0, 0, 0))
-		$CountDownLabel.add_theme_color_override("font_outline_color", Color(255, 255, 255))
-	elif message.contains("Avoid"):
-		$CountDownLabel.add_theme_font_size_override("font_size", 85)
-		$CountDownLabel.add_theme_color_override("font_color", Color(255, 0, 0))
-		$CountDownLabel.add_theme_color_override("font_outline_color", Color(255, 255, 255))
-	else:
-		$CountDownLabel.add_theme_font_size_override("font_size", 75)
-		$CountDownLabel.add_theme_color_override("font_color", Color(255, 255, 255))
-		$CountDownLabel.add_theme_color_override("font_outline_color", Color(0, 0, 0))
+	$MainMiddleLabel.text = message
+	#if message.contains("Space"):
+		#$CountDownLabel.add_theme_font_size_override("font_size", 100)
+		#$CountDownLabel.add_theme_color_override("font_color", Color(0, 0, 0))
+		#$CountDownLabel.add_theme_color_override("font_outline_color", Color(255, 255, 255))
+	#elif message.contains("Avoid"):
+		#$CountDownLabel.add_theme_font_size_override("font_size", 85)
+		#$CountDownLabel.add_theme_color_override("font_color", Color(255, 0, 0))
+		#$CountDownLabel.add_theme_color_override("font_outline_color", Color(255, 255, 255))
+	#else:
+		#$CountDownLabel.add_theme_font_size_override("font_size", 75)
+		#$CountDownLabel.add_theme_color_override("font_color", Color(255, 255, 255))
+		#$CountDownLabel.add_theme_color_override("font_outline_color", Color(0, 0, 0))
 
 func update_timer(time : float):
 	top_timer.text = str("%.2f" % time)
