@@ -28,6 +28,7 @@ var white_flash : ColorRect = ColorRect.new()
 func _ready() -> void:
 	randomize()
 	_initialize_spawns()
+	hud.update_quest_progress(artifacts_collected, 0)
 	_new_round()
 
 # _process function. handles anything that requires checks over the course of the round
@@ -42,6 +43,9 @@ func _new_round() -> void:
 	round_number += 1
 	round_timer.start()
 	round_timer.paused = true
+	hud.update_ready("ENDLESS\nSteal as much as you can!")
+	hud.update_quest_progress(artifacts_collected, 0)
+	hud.show_ready()
 	_place_artifact()
 	_place_portal()
 	_spawn_ghosts()
@@ -49,6 +53,8 @@ func _new_round() -> void:
 	_set_physics_process(false)
 	_set_invincibility(true)
 	await get_tree().create_timer(3).timeout
+	hud.hide_ready()
+	
 	_set_physics_process(true)
 	player.animate_invicibility()
 	round_timer.paused = false
@@ -192,6 +198,7 @@ func _on_score_added(points) -> void:
 	score += points
 	artifacts_collected += 1
 	hud.update_score(score)
+	hud.update_quest_progress(artifacts_collected, 0)
 
 # if you are spotted run the game over function
 func _on_spotted(observer, target) -> void:
