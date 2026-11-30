@@ -1,9 +1,11 @@
-[gd_scene load_steps=9 format=3 uid="uid://bgn2qmn7p2qxf"]
+[gd_scene load_steps=11 format=3 uid="uid://bgn2qmn7p2qxf"]
 
 [ext_resource type="Script" uid="uid://4wu0lvi7i2rf" path="res://game_objects/artifact.gd" id="1_32u3t"]
-[ext_resource type="Texture2D" uid="uid://bd6pt7tja3u1w" path="res://assets/artifacts/artifact_stand_empty.png" id="2_uci8d"]
-[ext_resource type="Texture2D" uid="uid://bpoxobhvg682a" path="res://assets/artifacts/artifact_item_purpleguy.png" id="3_uci8d"]
+[ext_resource type="Texture2D" uid="uid://bd6pt7tja3u1w" path="res://assets/artifacts/greek_pillar.png" id="2_uci8d"]
+[ext_resource type="Texture2D" uid="uid://bpoxobhvg682a" path="res://assets/artifacts/old_artifacts/artifact_item_purpleguy.png" id="3_uci8d"]
 [ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="4_02tqw"]
+[ext_resource type="Texture2D" uid="uid://2wc18y0njiek" path="res://assets/artifacts/old_artifacts/artifact_item_purpleguy_small.png" id="4_8qunf"]
+[ext_resource type="Script" uid="uid://b7hfbba5ngw1u" path="res://game_objects/artifact_float.gd" id="4_rs14i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_32u3t"]
 size = Vector2(64, 88)
@@ -41,6 +43,8 @@ polygon = PackedVector2Array(64, 0, 64, -84, 0, -84, 0, 0)
 position = Vector2(768, 576)
 script = ExtResource("1_32u3t")
 empty_stand_texture = ExtResource("2_uci8d")
+artifact_texture = ExtResource("3_uci8d")
+mini_artifact_texture = ExtResource("4_8qunf")
 
 [node name="Stand" type="Sprite2D" parent="."]
 z_index = 3
@@ -67,6 +71,7 @@ z_index = 12
 position = Vector2(0, -112)
 scale = Vector2(2, 2)
 texture = ExtResource("3_uci8d")
+script = ExtResource("4_rs14i")
 
 [node name="PointLight2D" type="PointLight2D" parent="artifactsprite"]
 scale = Vector2(1.82031, 1.82031)

@@ -1,0 +1,92 @@
+[gd_scene load_steps=10 format=3 uid="uid://bga3s1ntuybbg"]
+
+[ext_resource type="Script" uid="uid://4wu0lvi7i2rf" path="res://game_objects/artifact.gd" id="1_n4m0p"]
+[ext_resource type="Texture2D" uid="uid://brevly4ho4vwj" path="res://assets/artifacts/museum_artifacts/statue_1.png" id="2_8q57s"]
+[ext_resource type="Texture2D" uid="uid://deghs2awyi2h3" path="res://assets/artifacts/museum_artifacts/statue_1_small.png" id="3_b3vbb"]
+[ext_resource type="Texture2D" uid="uid://bd6pt7tja3u1w" path="res://assets/artifacts/greek_pillar.png" id="4_xpn5n"]
+[ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="5_hoeqd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_32u3t"]
+size = Vector2(47, 99)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_02tqw"]
+size = Vector2(128, 256)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_02tqw"]
+particle_flag_disable_z = true
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 1)
+emission_ring_height = 3.0
+emission_ring_radius = 3.0
+emission_ring_inner_radius = 0.0
+emission_ring_cone_angle = 90.0
+angle_min = -180.0
+angle_max = 180.0
+direction = Vector3(0, 0, 0)
+spread = 180.0
+flatness = 1.0
+initial_velocity_min = 45.0
+initial_velocity_max = 45.0
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -10.0
+radial_accel_max = -10.0
+scale_min = 4.0
+scale_max = 4.0
+color = Color(1, 1, 0.588235, 1)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_02tqw"]
+cull_mode = 1
+polygon = PackedVector2Array(61, -78, 46, -121, 26, -118, 12, -81, 12, -6, 50, -1, 47, -76)
+
+[node name="Artifact" type="Node2D" groups=["interactable"]]
+position = Vector2(768, 576)
+script = ExtResource("1_n4m0p")
+artifact_texture = ExtResource("2_8q57s")
+mini_artifact_texture = ExtResource("3_b3vbb")
+points = 300
+
+[node name="Stand" type="Sprite2D" parent="."]
+z_index = 3
+position = Vector2(0, -64)
+scale = Vector2(2, 2)
+texture = ExtResource("4_xpn5n")
+
+[node name="PedestalHitbox" type="StaticBody2D" parent="."]
+position = Vector2(0, -44)
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PedestalHitbox"]
+z_index = 3
+position = Vector2(0.5, -5.5)
+shape = SubResource("RectangleShape2D_32u3t")
+
+[node name="DetectionHitbox" type="Area2D" parent="."]
+position = Vector2(0, -44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionHitbox"]
+shape = SubResource("RectangleShape2D_02tqw")
+
+[node name="artifactsprite" type="Sprite2D" parent="."]
+z_index = 12
+position = Vector2(0, -65)
+scale = Vector2(2, 2)
+texture = ExtResource("2_8q57s")
+
+[node name="PointLight2D" type="PointLight2D" parent="artifactsprite"]
+position = Vector2(0, -8.5)
+scale = Vector2(1.82031, 1.82031)
+texture = ExtResource("5_hoeqd")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="artifactsprite"]
+z_index = 15
+emitting = false
+amount = 10
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.5
+trail_lifetime = 0.1
+process_material = SubResource("ParticleProcessMaterial_02tqw")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+position = Vector2(-32, 0)
+occluder = SubResource("OccluderPolygon2D_02tqw")
