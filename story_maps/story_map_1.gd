@@ -99,7 +99,10 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
-	ending_stats.pass_stats(100, 100, round_number - 1, score)
+	ending_stats.pass_stats(100, 
+		artifacts_collected, 
+		round_number - 1, 
+		score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()

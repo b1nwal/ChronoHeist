@@ -110,7 +110,10 @@ func update_score(score : int):
 	score_label.text = str(score)
 
 func update_quest_progress(current : int, max : int):
-	$QuestLabel.text = str(current) + "/" + str(max)
+	if (max == 0):
+		$QuestLabel.text = str(current)
+	else:
+		$QuestLabel.text = str(current) + "/" + str(max)
 
 func update_objective(objective):
 	if objective == 1:
