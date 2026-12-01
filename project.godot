@@ -42,6 +42,7 @@ buses/default_bus_layout="res://Audio/default_bus_layout.tres"
 
 FmodManager="*res://addons/fmod/FmodManager.gd"
 MainAudio="*res://Audio/mainAudio.tscn"
+Data="*res://game_objects/util/data.tscn"
 
 [display]
 
@@ -50,6 +51,7 @@ window/size/viewport_height=1080
 window/size/mode=4
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep_height"
+window/stretch/scale_mode="integer"
 
 [editor]
 

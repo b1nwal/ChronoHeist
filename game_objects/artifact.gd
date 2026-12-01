@@ -15,7 +15,6 @@ var point_value : int
 func _ready() -> void:
 	stand.texture = empty_stand_texture
 	artifact.texture = artifact_texture
-	_start_float()
  	
 func can_interact(player: Player) -> bool:
 	return not is_collected and not player.holding_item
@@ -37,9 +36,3 @@ func get_mini_artifact() -> CompressedTexture2D:
 # return the amount of points you should receive for the artifact
 func get_points() -> int:
 	return points
-
-# make the artifact move up and down
-func _start_float() -> void:
-	var t := create_tween().set_loops()
-	t.tween_property(artifact, "position", Vector2(0, -100), 1.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	t.tween_property(artifact, "position", Vector2(0, -112), 1.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)

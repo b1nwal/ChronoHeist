@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="6_qfux7"]
 [ext_resource type="PackedScene" uid="uid://3ce7imqslowc" path="res://endless_maps/endless_map_1.tscn" id="8_8367x"]
 [ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="9_8367x"]
-[ext_resource type="PackedScene" uid="uid://73uvuy0mfda4" path="res://story_maps/museum.tscn" id="10_8v3m6"]
+[ext_resource type="PackedScene" uid="uid://hwe75gv62fnh" path="res://story_maps/museum.tscn" id="10_8v3m6"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_pkrdv"]
 
@@ -333,10 +333,10 @@ wait_time = 30.0
 one_shot = true
 
 [node name="LevelIndicator" type="RichTextLabel" parent="."]
-offset_left = 840.0
-offset_top = 210.0
-offset_right = 1173.0
-offset_bottom = 424.0
+offset_left = 834.0
+offset_top = 162.0
+offset_right = 1167.0
+offset_bottom = 376.0
 theme_override_colors/default_color = Color(1, 1, 1, 1)
 theme_override_fonts/normal_font = ExtResource("9_8367x")
 theme_override_font_sizes/normal_font_size = 70
@@ -346,15 +346,25 @@ tab_size = 0
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
+[node name="Score" type="RichTextLabel" parent="."]
+offset_left = 753.0
+offset_top = 390.0
+offset_right = 1242.0
+offset_bottom = 456.0
+theme_override_fonts/normal_font = ExtResource("9_8367x")
+theme_override_font_sizes/normal_font_size = 60
+text = "HIGHSCORE:101"
+horizontal_alignment = 1
+
 [node name="LevelSelect" type="Node2D" parent="."]
 position = Vector2(-501, -673)
 
 [node name="Endless" parent="LevelSelect" instance=ExtResource("6_qfux7")]
 position = Vector2(1693, 1225)
 metadata/scene = ExtResource("8_8367x")
-metadata/name = "ENDLESS"
+metadata/name = "Endless"
 
-[node name="NotEndless" parent="LevelSelect" instance=ExtResource("6_qfux7")]
+[node name="Museum" parent="LevelSelect" instance=ExtResource("6_qfux7")]
 position = Vector2(1502, 1157)
 metadata/scene = ExtResource("10_8v3m6")
-metadata/name = "LEVEL 1"
+metadata/name = "Museum"
