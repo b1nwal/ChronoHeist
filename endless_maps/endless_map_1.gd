@@ -93,6 +93,8 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
+	Data.get_node("LevelData").update_score("EndlessData",score,futures)
+	Data.get_node("PlayerData").update_score(score)
 	ending_stats.pass_stats(100, artifacts_collected, round_number, score)
 	while game_over_sequence_started:
 		_remove_ghosts()

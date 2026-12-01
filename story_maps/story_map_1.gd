@@ -101,6 +101,9 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
+	Data.get_node("LevelData").update_score("MuseumData",score,futures)
+	Data.get_node("PlayerData").update_score(score)
+	#print(Data.get_node("LevelData").get_score("MuseumData"))
 	ending_stats.pass_stats(100, 
 		artifacts_collected, 
 		round_number, 
