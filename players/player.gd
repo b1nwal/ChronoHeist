@@ -19,10 +19,13 @@ const INTERACTION_INDICATOR_OFFSET := Vector2(0, -160)
 @onready var particles = $GPUParticles2D
 @onready var dash = $Dash
 @onready var flash = $Flash
+@onready var flashlight = $FlashLight
+@onready var cone = $Cone
 
 ## GAME STATES
 var gameoverseq := false
 var extraction_open := false
+var paused: bool = false
 
 ## PLAYER STATES
 var holding_item = null
@@ -87,16 +90,19 @@ func _obtain_v_vec():
 	return [a,position]
 
 func _process(_delta: float) -> void:
-	$FlashLight.rotation = facing.angle()
-	$Cone.rotation = facing.angle()
+	flashlight.rotation = facing.angle()
+	cone.rotation = facing.angle()
 	render_player(i_vec)
 	_update_interaction_indicator()
 
 func _physics_process(delta: float) -> void:
 	interactables = interactables_in_range()
-	i_vec = _obtain_v_vec()[0]
-	position = _obtain_v_vec()[1]
-	handle_movement(i_vec, delta)
+	if not paused:
+		i_vec = _obtain_v_vec()[0]
+		position = _obtain_v_vec()[1]
+		handle_movement(i_vec, delta)
+	else:
+		i_vec = Vector2(0,0)
 	handle_flashlight(delta)
 	
 	# check if distance to exit is < 64 px
@@ -109,7 +115,7 @@ func _physics_process(delta: float) -> void:
 		if global_position.distance_squared_to(extraction_point) < 4096:
 			on_exit_point_reached()
 			extraction_point_reached.emit()
-
+	
 	move_and_slide()
 	_update_current_interactable()
 
@@ -147,20 +153,21 @@ func handle_movement(i_vec, delta):
 	
 func render_player(v_vec):
 	if particles:
-			particles.emitting = true
-	if v_vec[0] > 0:
-		_render_player_helper("right")
-	elif v_vec[0] < 0:
-		_render_player_helper("left")
-	elif v_vec[1] > 0:
-		_render_player_helper("forward")
-	elif v_vec[1] < 0:
-		_render_player_helper("backward")
-	elif v_vec[0] == 0:
-		if holding_item:
-			animated_sprite.play("default_"+facing_direction+"_artifact")
-		else:
-			animated_sprite.play("default_"+facing_direction)
+		particles.emitting = v_vec != Vector2(0,0)
+	if not paused:
+		if v_vec[0] > 0:
+			_render_player_helper("right")
+		elif v_vec[0] < 0:
+			_render_player_helper("left")
+		elif v_vec[1] > 0:
+			_render_player_helper("forward")
+		elif v_vec[1] < 0:
+			_render_player_helper("backward")
+		elif v_vec[0] == 0:
+			if holding_item:
+				animated_sprite.play("default_"+facing_direction+"_artifact")
+			else:
+				animated_sprite.play("default_"+facing_direction)
 
 func _render_player_helper(direction):
 	facing_direction = direction
@@ -176,7 +183,7 @@ func set_invincible(boo):
 func handle_flashlight(delta: float) -> void:
 	if gameoverseq == false and invincible == false:
 		var target = null
-		for ray in $Cone.get_children():
+		for ray in cone.get_children():
 			if not ray.is_colliding():
 				continue
 			if ray.is_colliding():
@@ -273,3 +280,6 @@ func _update_interaction_indicator() -> void:
 		return
 	indicator.global_position = current_interactable.global_position + INTERACTION_INDICATOR_OFFSET
 	indicator.show()
+
+func pause(status : bool) -> void:
+	paused = status

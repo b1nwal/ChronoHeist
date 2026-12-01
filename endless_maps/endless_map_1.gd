@@ -149,7 +149,8 @@ func _set_invincibility(status : bool) -> void:
 
 # takes boolean. sets the physics process of players and ghosts to true or false
 func _set_physics_process(status : bool) -> void:
-	player.set_physics_process(status)
+	#player.set_physics_process(status)
+	player.pause(!status)
 	for past_player in past_players:
 		if is_instance_valid(past_player):
 			past_player.set_physics_process(status)
