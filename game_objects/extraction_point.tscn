@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://qlfiq4570a3x"]
+
+[ext_resource type="Texture2D" uid="uid://bxyvk5cnme243" path="res://assets/test_placeholders/extraction_point_unlock.png" id="1_dqk2j"]
+[ext_resource type="Script" uid="uid://dnpphjspp4std" path="res://game_objects/extraction_point.gd" id="1_yafwu"]
+[ext_resource type="Texture2D" uid="uid://bc4huyxuktnpt" path="res://assets/test_placeholders/extraction_point_lock.png" id="3_e05ja"]
+[ext_resource type="FontFile" uid="uid://6ind2jrich3v" path="res://font/press_start_2P.ttf" id="4_reid3"]
+[ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="4_vma34"]
+[ext_resource type="Material" uid="uid://dfdvexhb6pcdi" path="res://players/player_material.tres" id="4_w64wb"]
+
+[node name="ExtractionPoint" type="Node2D"]
+script = ExtResource("1_yafwu")
+variants = Array[Texture2D]([ExtResource("1_dqk2j"), ExtResource("3_e05ja")])
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = ExtResource("4_w64wb")
+scale = Vector2(4, 4)
+texture = ExtResource("1_dqk2j")
+
+[node name="PointLight2D" type="PointLight2D" parent="Sprite2D"]
+position = Vector2(0.250002, 1.90735e-06)
+scale = Vector2(0.738281, 0.738281)
+texture = ExtResource("4_vma34")
+texture_scale = 3.0
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.5
+offset_top = -11.5
+offset_right = 12.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_reid3")
+theme_override_font_sizes/font_size = 18
+text = "0/0"
+horizontal_alignment = 1

@@ -1,14 +1,14 @@
-[gd_scene load_steps=122 format=4 uid="uid://hwe75gv62fnh"]
+[gd_scene load_steps=127 format=4 uid="uid://hwe75gv62fnh"]
 
 [ext_resource type="Script" uid="uid://bnpho2bx12yg6" path="res://story_maps/story_map_1.gd" id="1_nk7de"]
 [ext_resource type="Texture2D" uid="uid://bepi6ltg0wa5t" path="res://assets/map_background/museum_tiles.png" id="2_66tvp"]
+[ext_resource type="Texture2D" uid="uid://b7adgr6p3orwa" path="res://assets/map_background/museum_background.png" id="3_rdqbw"]
 [ext_resource type="Texture2D" uid="uid://bowduym7q4y16" path="res://assets/artifacts/museum_artifacts/crystal_1.png" id="5_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://njqs0nf28y5" path="res://assets/artifacts/museum_artifacts/crystal_1_small.png" id="6_b4qty"]
 [ext_resource type="Texture2D" uid="uid://c1o7bcvbkg1qw" path="res://assets/artifacts/museum_artifacts/lobster_2.png" id="7_v408k"]
-[ext_resource type="Texture2D" uid="uid://b35eeeqh6pcs8" path="res://assets/map_background/map_layout_bg.png" id="7_wsqu0"]
 [ext_resource type="Texture2D" uid="uid://ce1lxecw57o4b" path="res://assets/artifacts/museum_artifacts/lobster_1.png" id="8_82f8w"]
 [ext_resource type="PackedScene" uid="uid://bgn2qmn7p2qxf" path="res://game_objects/artifact.tscn" id="8_vj008"]
-[ext_resource type="Script" uid="uid://ciwpvo3i3t3w0" path="res://UI/main_camera.gd" id="9_m5cqm"]
+[ext_resource type="Script" path="res://UI/main_camera.gd" id="9_m5cqm"]
 [ext_resource type="Texture2D" uid="uid://sr8qboy7fjwj" path="res://assets/artifacts/museum_artifacts/lobster_1_small.png" id="9_v408k"]
 [ext_resource type="Texture2D" uid="uid://ccusgtpetqcy0" path="res://assets/artifacts/museum_artifacts/bracelet_3.png" id="10_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://d2miw70vgbnxq" path="res://assets/artifacts/museum_artifacts/bust_1.png" id="10_xv65m"]
@@ -16,10 +16,11 @@
 [ext_resource type="Texture2D" uid="uid://bj8bgrddka5jn" path="res://assets/artifacts/museum_artifacts/bust_1_small.png" id="11_t5mto"]
 [ext_resource type="Texture2D" uid="uid://obvw8asgsllh" path="res://assets/artifacts/museum_artifacts/bust_2.png" id="12_t5mto"]
 [ext_resource type="Texture2D" uid="uid://drawjyxnh4xod" path="res://assets/artifacts/museum_artifacts/bust_3.png" id="13_kp4a6"]
+[ext_resource type="Texture2D" uid="uid://okuylmgjaojq" path="res://assets/artifacts/greek_pillar_2.png" id="14_e4ekw"]
 [ext_resource type="Texture2D" uid="uid://myuc584siqph" path="res://assets/artifacts/museum_artifacts/stone_1.png" id="14_noxxs"]
-[ext_resource type="Texture2D" path="res://assets/artifacts/artifact_item_freddy.png" id="15_cuvbl"]
+[ext_resource type="Texture2D" uid="uid://cp0xb1fr4u4fa" path="res://assets/artifacts/old_artifacts/artifact_item_freddy.png" id="15_cuvbl"]
 [ext_resource type="Texture2D" uid="uid://ctfpocei6lm8" path="res://assets/artifacts/museum_artifacts/stone_1_small.png" id="15_t00p4"]
-[ext_resource type="Texture2D" path="res://assets/artifacts/artifact_item_freddy_small.png" id="16_1hh72"]
+[ext_resource type="Texture2D" uid="uid://btuitw7yktdk4" path="res://assets/artifacts/old_artifacts/artifact_item_freddy_small.png" id="16_1hh72"]
 [ext_resource type="Texture2D" uid="uid://d4ibu03ydsbme" path="res://assets/artifacts/museum_artifacts/stone_2.png" id="16_cs4w6"]
 [ext_resource type="Texture2D" uid="uid://47fjlc2qtuys" path="res://assets/artifacts/museum_artifacts/sword_5.png" id="17_pk6lh"]
 [ext_resource type="Texture2D" uid="uid://f4srx27jg3to" path="res://assets/artifacts/museum_artifacts/sword_1_small.png" id="18_s6nds"]
@@ -40,12 +41,11 @@
 [ext_resource type="Texture2D" uid="uid://dpc6gh8u545lu" path="res://assets/artifacts/museum_artifacts/book_2.png" id="29_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://bq2bb6ctxg5do" path="res://assets/artifacts/museum_artifacts/pot_4.png" id="29_svc6p"]
 [ext_resource type="PackedScene" uid="uid://bw4aphjyapcqh" path="res://players/player.tscn" id="29_v4yan"]
-[ext_resource type="Texture2D" uid="uid://brevly4ho4vwj" path="res://assets/artifacts/museum_artifacts/statue_1.png" id="30_3xgb7"]
 [ext_resource type="Script" uid="uid://dn1d50r54uxxv" path="res://players/player.gd" id="30_5jojn"]
 [ext_resource type="Texture2D" uid="uid://betuv87te8yis" path="res://assets/artifacts/museum_artifacts/book_4.png" id="30_k6pln"]
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="31_0dqsq"]
-[ext_resource type="Texture2D" uid="uid://deghs2awyi2h3" path="res://assets/artifacts/museum_artifacts/statue_1_small.png" id="31_gta2w"]
 [ext_resource type="PackedScene" uid="uid://ble0wamj0w0l0" path="res://UI/hud.tscn" id="32_rdqbw"]
+[ext_resource type="Texture2D" uid="uid://b2q60yilhtw1k" path="res://assets/artifacts/museum_artifacts/bracelet_1.png" id="34_ndciq"]
 [ext_resource type="Texture2D" uid="uid://co1pyd2f6y0fx" path="res://assets/artifacts/museum_artifacts/necklace_1.png" id="34_v5qio"]
 [ext_resource type="Texture2D" uid="uid://c5ifm8v23670v" path="res://assets/artifacts/museum_artifacts/necklace_1_small.png" id="35_0ebx2"]
 [ext_resource type="Texture2D" uid="uid://f2hkoe2jk3jb" path="res://assets/artifacts/museum_artifacts/sword_4.png" id="35_8o3kn"]
@@ -57,8 +57,13 @@
 [ext_resource type="Texture2D" uid="uid://djgh552v58xu5" path="res://assets/artifacts/museum_artifacts/bracelet_2.png" id="38_bwqjx"]
 [ext_resource type="Texture2D" uid="uid://cyehomlvxschh" path="res://assets/artifacts/museum_artifacts/painting_3.png" id="38_fjtc5"]
 [ext_resource type="Texture2D" uid="uid://b26x6a5okj4y2" path="res://assets/artifacts/museum_artifacts/painting_4.png" id="39_8o3kn"]
+[ext_resource type="PackedScene" uid="uid://bga3s1ntuybbg" path="res://game_objects/artifact_statue.tscn" id="42_8o3kn"]
 [ext_resource type="Texture2D" uid="uid://x04itxu33a4x" path="res://assets/artifacts/museum_artifacts/crystal_2.png" id="43_qvm3c"]
-[ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="59_2e6a2"]
+[ext_resource type="Texture2D" uid="uid://dy7w0piljfm6b" path="res://assets/artifacts/museum_artifacts/statue_2.png" id="44_2e6a2"]
+[ext_resource type="PackedScene" uid="uid://daxpfdwxk5kjc" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
+[ext_resource type="PackedScene" uid="uid://025ihoscgw1q" path="res://game_objects/artifact_painting.tscn" id="52_v4yan"]
+[ext_resource type="Texture2D" uid="uid://d4fo26tc5i86t" path="res://assets/artifacts/stand_4.png" id="55_rdqbw"]
+[ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="63_rdqbw"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_66tvp"]
 polygon = PackedVector2Array(-16, 7.88611, 16, 8.23661, 16, 16, -16, 16)
@@ -251,7 +256,7 @@ texture_region_size = Vector2i(32, 32)
 5:0/0/terrain_set = 0
 5:0/0/terrain = 0
 5:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_e7v2n")
-5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -8.5871, 16, -8.5871, 16, -16, -16, -16)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, -16, -16, -16, -8, 16, -8)
 5:0/0/terrains_peering_bit/right_side = 0
 5:0/0/terrains_peering_bit/bottom_right_corner = 0
 5:0/0/terrains_peering_bit/bottom_side = 0
@@ -265,7 +270,7 @@ texture_region_size = Vector2i(32, 32)
 5:1/0/terrain_set = 0
 5:1/0/terrain = 0
 5:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_4qbjs")
-5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 5:1/0/terrains_peering_bit/right_side = 0
 5:1/0/terrains_peering_bit/left_side = 0
 5:1/0/terrains_peering_bit/top_left_corner = 0
@@ -275,7 +280,7 @@ texture_region_size = Vector2i(32, 32)
 6:1/0/terrain_set = 0
 6:1/0/terrain = 0
 6:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_3xgb7")
-6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 6:1/0/terrains_peering_bit/right_side = 0
 6:1/0/terrains_peering_bit/left_side = 0
 6:1/0/terrains_peering_bit/top_left_corner = 0
@@ -285,7 +290,7 @@ texture_region_size = Vector2i(32, 32)
 7:1/0/terrain_set = 0
 7:1/0/terrain = 0
 7:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_jyrlb")
-7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 7:1/0/terrains_peering_bit/right_side = 0
 7:1/0/terrains_peering_bit/bottom_right_corner = 0
 7:1/0/terrains_peering_bit/bottom_side = 0
@@ -296,11 +301,12 @@ texture_region_size = Vector2i(32, 32)
 0:2/0 = 0
 1:2/0 = 0
 2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 4, -16, 4)
 3:2/0 = 0
 3:2/0/terrain_set = 0
 3:2/0/terrain = 0
 3:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_t5mto")
-3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.79849, 8.76234, 16, 7.36037, 16, 16)
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 3:2/0/terrains_peering_bit/right_side = 0
 3:2/0/terrains_peering_bit/bottom_side = 0
 3:2/0/terrains_peering_bit/bottom_left_corner = 0
@@ -312,7 +318,7 @@ texture_region_size = Vector2i(32, 32)
 4:2/0/terrain_set = 0
 4:2/0/terrain = 0
 4:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_s6nds")
-4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 4:2/0/terrains_peering_bit/right_side = 0
 4:2/0/terrains_peering_bit/left_side = 0
 4:2/0/terrains_peering_bit/top_left_corner = 0
@@ -332,7 +338,7 @@ texture_region_size = Vector2i(32, 32)
 7:2/0/terrain_set = 0
 7:2/0/terrain = 0
 7:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_b4qty")
-7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.5871, -16, -8.5871, 16, -16, 16, -16, -16)
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, 16, -8, 16, -8, -16)
 7:2/0/terrains_peering_bit/right_side = 0
 7:2/0/terrains_peering_bit/bottom_right_corner = 0
 7:2/0/terrains_peering_bit/bottom_side = 0
@@ -342,7 +348,7 @@ texture_region_size = Vector2i(32, 32)
 8:2/0/terrain_set = 0
 8:2/0/terrain = 0
 8:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_v4yan")
-8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 8:2/0/terrains_peering_bit/right_side = 0
 8:2/0/terrains_peering_bit/bottom_right_corner = 0
 8:2/0/terrains_peering_bit/bottom_side = 0
@@ -350,7 +356,7 @@ texture_region_size = Vector2i(32, 32)
 9:2/0/terrain_set = 0
 9:2/0/terrain = 0
 9:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_y46ln")
-9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 9:2/0/terrains_peering_bit/right_side = 0
 9:2/0/terrains_peering_bit/bottom_right_corner = 0
 9:2/0/terrains_peering_bit/bottom_side = 0
@@ -359,12 +365,12 @@ texture_region_size = Vector2i(32, 32)
 2:3/0 = 0
 2:3/0/terrain_set = 0
 2:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_f47qg")
-2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, -16, 8.2366, 7.62324, 8.5871, 8.5871, -16, 16, -16, 16, 16)
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, 16, -16, 16, -16, 8, 8, 8)
 3:3/0 = 0
 3:3/0/terrain_set = 0
 3:3/0/terrain = 0
 3:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_kp4a6")
-3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 3:3/0/terrains_peering_bit/bottom_side = 0
 3:3/0/terrains_peering_bit/bottom_left_corner = 0
 3:3/0/terrains_peering_bit/left_side = 0
@@ -374,7 +380,7 @@ texture_region_size = Vector2i(32, 32)
 4:3/0/terrain_set = 0
 4:3/0/terrain = 0
 4:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_ayqj2")
-4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.79849, 8.76234, 16, 7.36037, 16, 16)
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 4:3/0/terrains_peering_bit/right_side = 0
 4:3/0/terrains_peering_bit/bottom_side = 0
 4:3/0/terrains_peering_bit/bottom_left_corner = 0
@@ -386,7 +392,7 @@ texture_region_size = Vector2i(32, 32)
 5:3/0/terrain_set = 0
 5:3/0/terrain = 0
 5:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_vj008")
-5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 5:3/0/terrains_peering_bit/right_side = 0
 5:3/0/terrains_peering_bit/bottom_right_corner = 0
 5:3/0/terrains_peering_bit/bottom_side = 0
@@ -398,7 +404,7 @@ texture_region_size = Vector2i(32, 32)
 7:3/0/terrain_set = 0
 7:3/0/terrain = 0
 7:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_k6pln")
-7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, 16, 16, 8.2366, -7.62324, 8.5871, -8.5871, -16, -16, -16, -16, 16)
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, 16, 16, 16, 16, 8, -8, 8)
 7:3/0/terrains_peering_bit/right_side = 0
 7:3/0/terrains_peering_bit/top_side = 0
 7:3/0/terrains_peering_bit/top_right_corner = 0
@@ -406,7 +412,7 @@ texture_region_size = Vector2i(32, 32)
 8:3/0/terrain_set = 0
 8:3/0/terrain = 0
 8:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_5jojn")
-8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, -8.2366, 7.62324, -8.5871, 8.5871, 16, 16, 16, 16, -16)
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 8:3/0/terrains_peering_bit/bottom_side = 0
 8:3/0/terrains_peering_bit/bottom_left_corner = 0
 8:3/0/terrains_peering_bit/left_side = 0
@@ -414,7 +420,7 @@ texture_region_size = Vector2i(32, 32)
 9:3/0/terrain_set = 0
 9:3/0/terrain = 0
 9:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_e65pa")
-9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, -8.2366, 7.62324, -8.5871, 8.5871, 16, 16, 16, 16, -16)
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 9:3/0/terrains_peering_bit/bottom_side = 0
 9:3/0/terrains_peering_bit/bottom_left_corner = 0
 9:3/0/terrains_peering_bit/left_side = 0
@@ -424,7 +430,7 @@ texture_region_size = Vector2i(32, 32)
 3:4/0/terrain_set = 0
 3:4/0/terrain = 0
 3:4/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_qonpg")
-3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 3:4/0/terrains_peering_bit/bottom_side = 0
 3:4/0/terrains_peering_bit/bottom_left_corner = 0
 3:4/0/terrains_peering_bit/left_side = 0
@@ -434,7 +440,7 @@ texture_region_size = Vector2i(32, 32)
 4:4/0/terrain_set = 0
 4:4/0/terrain = 0
 4:4/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_cuvbl")
-4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, -16, -7.79849, -8.76234, -16, -7.36037, -16, -16)
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, -8, -8, -8)
 4:4/0/terrains_peering_bit/right_side = 0
 4:4/0/terrains_peering_bit/bottom_right_corner = 0
 4:4/0/terrains_peering_bit/bottom_side = 0
@@ -446,7 +452,7 @@ texture_region_size = Vector2i(32, 32)
 5:4/0/terrain_set = 0
 5:4/0/terrain = 0
 5:4/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_8yj07")
-5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, -16, 7.79849, -8.76234, 16, -7.36037, 16, -16)
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, -8, 8, -8)
 5:4/0/terrains_peering_bit/right_side = 0
 5:4/0/terrains_peering_bit/bottom_right_corner = 0
 5:4/0/terrains_peering_bit/bottom_side = 0
@@ -459,165 +465,167 @@ texture_region_size = Vector2i(32, 32)
 5:5/0 = 0
 5:5/0/terrain_set = 0
 5:5/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_ceca3")
-5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 6:5/0 = 0
 6:5/0/terrain_set = 0
 6:5/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_gta2w")
-6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 7:5/0 = 0
 7:5/0/terrain_set = 0
 7:5/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_hhfcd")
-7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 10:5/0 = 0
 10:5/0/terrain_set = 0
 10:5/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_66tvp")
-10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, 8.5871, -16, 8.5871, -16, 16, 16, 16)
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 2:6/0 = 0
+2:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 4, -16, 4)
 3:6/0 = 0
 3:6/0/terrain_set = 0
 3:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_3wmj5")
-3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.79849, 8.76234, 16, 7.36037, 16, 16)
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 4:6/0 = 0
 4:6/0/terrain_set = 0
 4:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_1hh72")
-4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 5:6/0 = 0
 5:6/0/terrain_set = 0
 5:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_vejow")
-5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.5871, 16, -8.5871, -16, -16, -16, -16, 16)
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, 16, -8, 16, -8, -16)
 7:6/0 = 0
 7:6/0/terrain_set = 0
 7:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_feudu")
-7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.5871, -16, -8.5871, 16, -16, 16, -16, -16)
+7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, 16, -8, 16, -8, -16)
 8:6/0 = 0
 8:6/0/terrain_set = 0
 8:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_0dqsq")
-8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 9:6/0 = 0
 9:6/0/terrain_set = 0
 9:6/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_qfrrf")
-9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 2:7/0 = 0
 2:7/0/terrain_set = 0
 2:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_dqegv")
-2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, -16, 8.2366, 7.62324, 8.5871, 8.5871, -16, 16, -16, 16, 16)
+2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, 16, -16, 16, -16, 8, 8, 8)
 3:7/0 = 0
 3:7/0/terrain_set = 0
 3:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_lqib3")
-3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 4:7/0 = 0
 4:7/0/terrain_set = 0
 4:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_uwbw0")
-4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, -16, 8.2366, 7.62324, 8.5871, 8.5871, -16, 16, -16, 16, 16)
+4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 5:7/0 = 0
 5:7/0/terrain_set = 0
 5:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_svc6p")
-5:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+5:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 7:7/0 = 0
 7:7/0/terrain_set = 0
 7:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_fjtc5")
-7:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, 16, 16, 8.2366, -7.62324, 8.5871, -8.5871, -16, -16, -16, -16, 16)
+7:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, 16, 16, 16, 16, 8, -8, 8)
 8:7/0 = 0
 8:7/0/terrain_set = 0
 8:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_rdqbw")
-8:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.62324, -8.5871, -16, -7.71087, -16, -16, 16, -16, 16, 7.36037, 16, 16)
+8:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 9:7/0 = 0
 9:7/0/terrain_set = 0
 9:7/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_inia2")
-9:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.62324, -8.5871, -16, -7.71087, -16, -16, 16, -16, 16, 7.36037, 16, 16)
+9:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 3:8/0 = 0
 3:8/0/terrain_set = 0
 3:8/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_noxxs")
-3:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 4:8/0 = 0
 4:8/0/terrain_set = 0
 4:8/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_nk7de")
-4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, -16, -7.79849, -8.76234, -16, -7.36037, -16, -16)
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, -8, -8, -8)
 5:8/0 = 0
 5:8/0/terrain_set = 0
 5:8/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_v5qio")
-5:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, -16, 7.79849, -8.76234, 16, -7.36037, 16, -16)
+5:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, -8, 8, -8)
 5:9/0 = 0
 5:9/0/terrain_set = 0
 5:9/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_0ebx2")
-5:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+5:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 6:9/0 = 0
 6:9/0/terrain_set = 0
 6:9/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_bwqjx")
-6:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+6:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 7:9/0 = 0
 7:9/0/terrain_set = 0
 7:9/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_8o3kn")
-7:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+7:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 10:9/0 = 0
 10:9/0/terrain_set = 0
 10:9/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_m5cqm")
-10:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+10:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 2:10/0 = 0
+2:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 4, -16, 4)
 3:10/0 = 0
 3:10/0/terrain_set = 0
 3:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_82f8w")
-3:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.79849, 8.76234, 16, 7.36037, 16, 16)
+3:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 4:10/0 = 0
 4:10/0/terrain_set = 0
 4:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_t00p4")
-4:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 8.5871, 16, 8.5871, 16, 16, -16, 16)
+4:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, 16, 16, 8, -16, 8)
 5:10/0 = 0
 5:10/0/terrain_set = 0
 5:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_cjjvs")
-5:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.5871, 16, -8.5871, -16, -16, -16, -16, 16)
+5:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, 16, -8, 16, -8, -16)
 7:10/0 = 0
 7:10/0/terrain_set = 0
 7:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_fcb4d")
-7:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.5871, -16, -8.5871, 16, -16, 16, -16, -16)
+7:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, 16, -8, 16, -8, -16)
 8:10/0 = 0
 8:10/0/terrain_set = 0
 8:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_e4ekw")
-8:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+8:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 9:10/0 = 0
 9:10/0/terrain_set = 0
 9:10/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_ndciq")
-9:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, -8.2366, -7.62324, -8.5871, -8.5871, 16, -16, 16, -16, -16)
+9:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, -16, 16, -16, 16, -8, -8, -8)
 2:11/0 = 0
 2:11/0/terrain_set = 0
 2:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_v55ai")
-2:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, -16, 8.2366, 7.62324, 8.5871, 8.5871, -16, 16, -16, 16, 16)
+2:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, 16, -16, 16, -16, 8, 8, 8)
 3:11/0 = 0
 3:11/0/terrain_set = 0
 3:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_v408k")
-3:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 4:11/0 = 0
 4:11/0/terrain_set = 0
 4:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_cs4w6")
-4:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.79849, 8.76234, 16, 7.36037, 16, 16)
+4:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, 8, 8, 8)
 5:11/0 = 0
 5:11/0/terrain_set = 0
 5:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_npkqa")
-5:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, 16, -7.79849, 8.76234, -16, 7.36037, -16, 16)
+5:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 16, -16, 16, -16, 8, -8, 8)
 7:11/0 = 0
 7:11/0/terrain_set = 0
 7:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_qvm3c")
-7:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, 16, 16, 8.2366, -7.62324, 8.5871, -8.5871, -16, -16, -16, -16, 16)
+7:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, 16, 16, 16, 16, 8, -8, 8)
 8:11/0 = 0
 8:11/0/terrain_set = 0
 8:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_2e6a2")
-8:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, 16, 7.62324, -8.5871, -16, -7.71087, -16, -16, 16, -16, 16, 7.36037, 16, 16)
+8:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 9:11/0 = 0
 9:11/0/terrain_set = 0
 9:11/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_i46h6")
-9:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, -16, -8.2366, 7.62324, -8.5871, 8.5871, 16, 16, 16, 16, -16)
+9:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 16, 16, 16, 16, -16, -16, -16, -16, -8, 8, -8)
 3:12/0 = 0
 3:12/0/terrain_set = 0
 3:12/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_xv65m")
-3:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(8.5871, -16, 8.5871, 16, 16, 16, 16, -16)
+3:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, -16, 16, 16, 8, 16, 8, -16)
 4:12/0 = 0
 4:12/0/terrain_set = 0
 4:12/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_pk6lh")
-4:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.62324, -16, -7.79849, -8.76234, -16, -7.36037, -16, -16)
+4:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -16, -16, -16, -16, -8, -8, -8)
 5:12/0 = 0
 5:12/0/terrain_set = 0
 5:12/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_e23fc")
-5:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.62324, -16, 7.79849, -8.76234, 16, -7.36037, 16, -16)
+5:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -16, 16, -16, 16, -8, 8, -8)
 
 [sub_resource type="TileSet" id="TileSet_v55ai"]
 tile_size = Vector2i(32, 32)
@@ -650,43 +658,62 @@ tile_set = SubResource("TileSet_v55ai")
 
 [node name="Background" type="Node2D" parent="map"]
 
-[node name="Map-layoutBg2" type="Sprite2D" parent="map/Background"]
-z_index = -11
-position = Vector2(4728, 1408)
-scale = Vector2(2.05319, 2.20455)
-texture = ExtResource("7_wsqu0")
-
-[node name="Map-layoutBg3" type="Sprite2D" parent="map/Background"]
-z_index = -11
-position = Vector2(-1696, 1408)
-scale = Vector2(2, 2.20455)
-texture = ExtResource("7_wsqu0")
-
 [node name="Map-layoutBg" type="Sprite2D" parent="map/Background"]
 z_index = -11
-position = Vector2(1496, 1408)
+position = Vector2(1907, 1610)
 scale = Vector2(2, 1.964)
-texture = ExtResource("7_wsqu0")
+texture = ExtResource("3_rdqbw")
 
 [node name="extraction_point" type="Marker2D" parent="map"]
-position = Vector2(609, 2911)
+position = Vector2(609, 2890)
 
 [node name="playerspawns" type="Node2D" parent="map"]
 
+[node name="playerspawn12" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2930, 2111)
+
+[node name="playerspawn11" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1064, 1461)
+
+[node name="playerspawn10" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(137, 1459)
+
+[node name="playerspawn9" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(3255, 2110)
+
+[node name="playerspawn8" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2932, 63)
+
+[node name="playerspawn7" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2373, 69)
+
+[node name="playerspawn6" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(3288, 192)
+
+[node name="playerspawn5" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1224, 51)
+
+[node name="playerspawn4" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1003, 2808)
+
+[node name="playerspawn3" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(211, 2805)
+
 [node name="playerspawn2" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(169, 1242)
+position = Vector2(148, 837)
 
 [node name="playerspawn" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(1081, 1222)
+position = Vector2(1084, 834)
 
 [node name="artifacts" type="Node2D" parent="map"]
 position = Vector2(0, 1)
 
 [node name="Artifact3" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(992, 991)
-artifact_texture = ExtResource("5_qvm3c")
-mini_artifact_texture = ExtResource("6_b4qty")
-points = 100
+position = Vector2(926, 987)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("35_8o3kn")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 150
 
 [node name="Artifact2" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(704, 927)
@@ -701,43 +728,45 @@ mini_artifact_texture = ExtResource("9_v408k")
 points = 100
 
 [node name="Artifact11" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(196, 1023)
+position = Vector2(213, 1064)
+empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("10_qvm3c")
 mini_artifact_texture = ExtResource("11_ayqj2")
-points = 100
+points = 150
 
 [node name="Artifact4" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 1683)
+position = Vector2(194, 1705)
 artifact_texture = ExtResource("10_xv65m")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact5" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 1932)
+position = Vector2(194, 1953)
 artifact_texture = ExtResource("12_t5mto")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact10" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(608, 1855)
+position = Vector2(608, 1893)
+empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("15_cuvbl")
 mini_artifact_texture = ExtResource("16_1hh72")
-points = 100
+points = 250
 
 [node name="Artifact6" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 2177)
+position = Vector2(194, 2190)
 artifact_texture = ExtResource("13_kp4a6")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact7" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1016, 1683)
+position = Vector2(1016, 1704)
 artifact_texture = ExtResource("14_noxxs")
 mini_artifact_texture = ExtResource("15_t00p4")
 points = 100
 
 [node name="Artifact8" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1016, 1932)
+position = Vector2(1016, 1941)
 artifact_texture = ExtResource("16_cs4w6")
 mini_artifact_texture = ExtResource("15_t00p4")
 points = 100
@@ -748,18 +777,6 @@ artifact_texture = ExtResource("17_pk6lh")
 mini_artifact_texture = ExtResource("18_s6nds")
 points = 100
 
-[node name="Artifact12" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2464, 2239)
-artifact_texture = ExtResource("23_1hh72")
-mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
-
-[node name="Artifact13" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2594, 2239)
-artifact_texture = ExtResource("23_ayqj2")
-mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
-
 [node name="Artifact18" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2146, 1952)
 artifact_texture = ExtResource("25_vj008")
@@ -767,28 +784,30 @@ mini_artifact_texture = ExtResource("26_8yj07")
 points = 100
 
 [node name="Artifact28" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1322, 976)
+position = Vector2(1622, 974)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("30_k6pln")
+mini_artifact_texture = ExtResource("28_fcb4d")
+points = 200
+
+[node name="Artifact30" parent="map/artifacts" instance=ExtResource("8_vj008")]
+position = Vector2(1408, 388)
 artifact_texture = ExtResource("27_jyrlb")
 mini_artifact_texture = ExtResource("28_fcb4d")
 points = 100
 
-[node name="Artifact30" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1267, 171)
-artifact_texture = ExtResource("29_b4qty")
-mini_artifact_texture = ExtResource("28_fcb4d")
-points = 100
-
 [node name="Artifact31" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1854, 171)
-artifact_texture = ExtResource("30_k6pln")
+position = Vector2(1724, 386)
+artifact_texture = ExtResource("29_qvm3c")
 mini_artifact_texture = ExtResource("28_fcb4d")
 points = 100
 
 [node name="Artifact29" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1571, 976)
-artifact_texture = ExtResource("29_qvm3c")
+position = Vector2(1332, 973)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("29_b4qty")
 mini_artifact_texture = ExtResource("28_fcb4d")
-points = 100
+points = 150
 
 [node name="Artifact19" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2340, 1952)
@@ -797,7 +816,7 @@ mini_artifact_texture = ExtResource("26_8yj07")
 points = 100
 
 [node name="Artifact20" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2523, 1952)
+position = Vector2(2537, 1952)
 artifact_texture = ExtResource("28_vejow")
 mini_artifact_texture = ExtResource("26_8yj07")
 points = 100
@@ -810,99 +829,130 @@ points = 100
 
 [node name="Artifact26" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(3026, 1407)
-artifact_texture = ExtResource("29_svc6p")
-mini_artifact_texture = ExtResource("26_8yj07")
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("5_qvm3c")
+mini_artifact_texture = ExtResource("6_b4qty")
 points = 100
 
 [node name="Artifact36" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2057, 1060)
-artifact_texture = ExtResource("35_8o3kn")
-mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
-
-[node name="Artifact37" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2331, 1639)
-artifact_texture = ExtResource("36_e4ekw")
-mini_artifact_texture = ExtResource("6_b4qty")
-points = 100
-
-[node name="Artifact32" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(3200, 198)
-artifact_texture = ExtResource("35_hhfcd")
-mini_artifact_texture = ExtResource("36_feudu")
-points = 100
-
-[node name="Artifact33" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2139, 198)
-artifact_texture = ExtResource("37_fjtc5")
-mini_artifact_texture = ExtResource("36_feudu")
-points = 100
-
-[node name="Artifact34" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2049, 657)
-artifact_texture = ExtResource("38_fjtc5")
-mini_artifact_texture = ExtResource("36_feudu")
-points = 100
-
-[node name="Artifact35" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(3261, 657)
-artifact_texture = ExtResource("39_8o3kn")
-mini_artifact_texture = ExtResource("36_feudu")
-points = 100
-
-[node name="Artifact27" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2653, 684)
-artifact_texture = ExtResource("30_3xgb7")
-mini_artifact_texture = ExtResource("31_gta2w")
-points = 100
-
-[node name="Artifact14" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2723, 2239)
-artifact_texture = ExtResource("25_uwbw0")
-mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
-
-[node name="Artifact15" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2723, 2462)
-artifact_texture = ExtResource("26_nk7de")
-mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
-
-[node name="Artifact16" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2592, 2462)
-artifact_texture = ExtResource("28_4qbjs")
-mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
-
-[node name="Artifact22" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2078, 2764)
-artifact_texture = ExtResource("34_v5qio")
-mini_artifact_texture = ExtResource("35_0ebx2")
-points = 100
-
-[node name="Artifact23" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2270, 2764)
+empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("43_qvm3c")
 mini_artifact_texture = ExtResource("6_b4qty")
 points = 100
 
+[node name="Artifact37" parent="map/artifacts" instance=ExtResource("8_vj008")]
+position = Vector2(2331, 1639)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("36_e4ekw")
+mini_artifact_texture = ExtResource("6_b4qty")
+points = 200
+
+[node name="Artifact38" parent="map/artifacts" instance=ExtResource("42_8o3kn")]
+position = Vector2(2654, 659)
+artifact_texture = ExtResource("44_2e6a2")
+
+[node name="Artifact39" parent="map/artifacts" instance=ExtResource("42_8o3kn")]
+position = Vector2(217, 2492)
+points = 100
+
+[node name="Artifact22" parent="map/artifacts" instance=ExtResource("8_vj008")]
+position = Vector2(2723, 2764)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("34_v5qio")
+mini_artifact_texture = ExtResource("35_0ebx2")
+points = 300
+
+[node name="Artifact23" parent="map/artifacts" instance=ExtResource("8_vj008")]
+position = Vector2(2270, 2764)
+empty_stand_texture = ExtResource("14_e4ekw")
+artifact_texture = ExtResource("34_ndciq")
+mini_artifact_texture = ExtResource("11_ayqj2")
+points = 250
+
 [node name="Artifact24" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2463, 2764)
+position = Vector2(2530, 2764)
+empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("36_3xgb7")
 mini_artifact_texture = ExtResource("35_0ebx2")
-points = 100
+points = 300
 
 [node name="Artifact25" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2647, 2764)
+position = Vector2(2085, 2764)
+empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("38_bwqjx")
 mini_artifact_texture = ExtResource("11_ayqj2")
+points = 250
+
+[node name="Artifact27" parent="map/artifacts" instance=ExtResource("52_v4yan")]
+position = Vector2(3262, 551)
+artifact_texture = ExtResource("39_8o3kn")
+mini_artifact_texture = ExtResource("36_feudu")
 points = 100
 
-[node name="Artifact17" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2463, 2462)
+[node name="Artifact35" parent="map/artifacts" instance=ExtResource("52_v4yan")]
+position = Vector2(3190, 39)
+artifact_texture = ExtResource("37_fjtc5")
+mini_artifact_texture = ExtResource("36_feudu")
+points = 100
+
+[node name="Artifact40" parent="map/artifacts" instance=ExtResource("52_v4yan")]
+position = Vector2(2096, 37)
+artifact_texture = ExtResource("35_hhfcd")
+mini_artifact_texture = ExtResource("36_feudu")
+points = 100
+
+[node name="Artifact41" parent="map/artifacts" instance=ExtResource("52_v4yan")]
+position = Vector2(2049, 549)
+artifact_texture = ExtResource("38_fjtc5")
+mini_artifact_texture = ExtResource("36_feudu")
+points = 100
+
+[node name="Artifact32" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2398, 2464)
 artifact_texture = ExtResource("29_cjjvs")
 mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
+points = 200
+
+[node name="Artifact33" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2796, 2462)
+empty_stand_texture = ExtResource("55_rdqbw")
+artifact_texture = ExtResource("28_4qbjs")
+mini_artifact_texture = ExtResource("27_e7v2n")
+points = 150
+
+[node name="Artifact34" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2603, 2461)
+empty_stand_texture = ExtResource("55_rdqbw")
+artifact_texture = ExtResource("26_nk7de")
+mini_artifact_texture = ExtResource("27_e7v2n")
+points = 150
+
+[node name="Artifact42" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2077, 2241)
+empty_stand_texture = ExtResource("55_rdqbw")
+artifact_texture = ExtResource("23_ayqj2")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 150
+
+[node name="Artifact45" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2275, 2241)
+artifact_texture = ExtResource("17_pk6lh")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 200
+
+[node name="Artifact43" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2685, 2241)
+empty_stand_texture = ExtResource("55_rdqbw")
+artifact_texture = ExtResource("23_1hh72")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 150
+
+[node name="Artifact44" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2481, 2241)
+artifact_texture = ExtResource("25_uwbw0")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 200
 
 [node name="mapdimmer" type="CanvasModulate" parent="map"]
 color = Color(0.575081, 0.605724, 0.662387, 1)
@@ -917,14 +967,16 @@ position = Vector2(238, -83)
 script = ExtResource("30_5jojn")
 
 [node name="MainCamera" type="Camera2D" parent="Player"]
+zoom = Vector2(2, 2)
 script = ExtResource("9_m5cqm")
 
 [node name="Portal" parent="." instance=ExtResource("31_0dqsq")]
 
 [node name="HUD" parent="." instance=ExtResource("32_rdqbw")]
 
-[node name="EndingStats" parent="." instance=ExtResource("59_2e6a2")]
+[node name="EndingStats" parent="." instance=ExtResource("63_rdqbw")]
 
+[connection signal="timeout" from="map/RoundTimer" to="." method="_on_round_timer_timeout"]
 [connection signal="exit_point_reached" from="Player" to="." method="_on_exit_reached"]
 [connection signal="extraction_point_reached" from="Player" to="." method="_on_extraction_reached"]
 [connection signal="score_earned" from="Player" to="." method="_on_score_added"]

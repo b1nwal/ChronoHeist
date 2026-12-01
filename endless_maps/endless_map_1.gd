@@ -54,7 +54,6 @@ func _new_round() -> void:
 	_set_invincibility(true)
 	await get_tree().create_timer(3).timeout
 	hud.hide_ready()
-	
 	_set_physics_process(true)
 	player.animate_invicibility()
 	round_timer.paused = false
@@ -96,7 +95,7 @@ func _game_over():
 	_frame_whole_map()
 	Data.get_node("LevelData").update_score("EndlessData",score,futures)
 	Data.get_node("PlayerData").update_score(score)
-	ending_stats.pass_stats(100, 100, round_number - 1, score)
+	ending_stats.pass_stats(100, artifacts_collected, round_number, score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()
@@ -104,6 +103,7 @@ func _game_over():
 		_set_physics_process(false)
 		await get_tree().create_timer(3).timeout
 		_set_physics_process(true)
+		player.pause(true)
 		await get_tree().create_timer(30).timeout
 
 # randomly places a portal that is not the player spawn
@@ -151,7 +151,8 @@ func _set_invincibility(status : bool) -> void:
 
 # takes boolean. sets the physics process of players and ghosts to true or false
 func _set_physics_process(status : bool) -> void:
-	player.set_physics_process(status)
+	#player.set_physics_process(status)
+	player.pause(!status)
 	for past_player in past_players:
 		if is_instance_valid(past_player):
 			past_player.set_physics_process(status)
