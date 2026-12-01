@@ -13,7 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://ldf7jq1ppv66" path="res://assets/portals/portal_indicator_top_right.png" id="11_pueji"]
 [ext_resource type="Texture2D" uid="uid://cy7vo1fp4lin2" path="res://assets/portals/portal_indicator_up.png" id="12_4evux"]
 [ext_resource type="Texture2D" uid="uid://0np8awtgwp2i" path="res://assets/portals/artifact_indicator.png" id="13_8nmcf"]
-[ext_resource type="Texture2D" uid="uid://2wc18y0njiek" path="res://assets/artifacts/artifact_item_purpleguy_small.png" id="13_sab3h"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/artifact_item_purpleguy_small.png" id="13_sab3h"]
 
 [node name="HUD" type="CanvasLayer"]
 script = ExtResource("1_37p78")
