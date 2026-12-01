@@ -101,6 +101,7 @@ func _physics_process(delta: float) -> void:
 		i_vec = _obtain_v_vec()[0]
 		position = _obtain_v_vec()[1]
 		handle_movement(i_vec, delta)
+		move_and_slide()
 	else:
 		i_vec = Vector2(0,0)
 	handle_flashlight(delta)
@@ -116,7 +117,6 @@ func _physics_process(delta: float) -> void:
 			on_exit_point_reached()
 			extraction_point_reached.emit()
 	
-	move_and_slide()
 	_update_current_interactable()
 
 func animate_invicibility() -> void:
