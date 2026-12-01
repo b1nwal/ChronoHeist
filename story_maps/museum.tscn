@@ -861,6 +861,8 @@ sources/3 = SubResource("TileSetAtlasSource_inia2")
 
 [node name="Museum" type="Node2D"]
 script = ExtResource("1_nk7de")
+map_size = Vector2(3400, 3200)
+map_center = Vector2(1800, 1500)
 
 [node name="map" type="Node2D" parent="."]
 visibility_layer = 2
@@ -896,7 +898,7 @@ tile_set = SubResource("TileSet_v55ai")
 
 [node name="Map-layoutBg" type="Sprite2D" parent="map/Background"]
 z_index = -11
-position = Vector2(1907, 1610)
+position = Vector2(1851, 1610)
 scale = Vector2(2, 1.964)
 texture = ExtResource("3_rdqbw")
 
