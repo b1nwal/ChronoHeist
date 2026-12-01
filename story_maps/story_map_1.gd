@@ -24,7 +24,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
-var artifacts_required : int = 2
+var artifacts_required : int = 5
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -82,7 +82,7 @@ func _display_round_start_hud():
 	hud.show_ready()
 
 func _check_game_rules():
-	if artifacts_collected >= 2:
+	if artifacts_collected >= artifacts_required:
 		extraction_open = true
 		player.set_extraction_open(true)
 
