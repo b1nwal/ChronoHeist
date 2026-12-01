@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://b3abkj4alinc3"]
+
+[ext_resource type="Script" uid="uid://d1oxpy84wi83d" path="res://game_objects/util/player_data.gd" id="1_j0ihh"]
+[ext_resource type="Script" uid="uid://c8tpd7tlnkxdn" path="res://game_objects/util/level_data.gd" id="2_uc31t"]
+
+[node name="Data" type="Node2D"]
+
+[node name="PlayerData" type="Node2D" parent="."]
+script = ExtResource("1_j0ihh")
+metadata/score = 0
+
+[node name="LevelData" type="Node2D" parent="."]
+script = ExtResource("2_uc31t")
+
+[node name="EndlessData" type="Node2D" parent="LevelData"]
+metadata/highscore = 0
+metadata/highscore_replay = []
+
+[node name="MuseumData" type="Node2D" parent="LevelData"]
+metadata/highscore = 0
+metadata/highscore_replay = []
