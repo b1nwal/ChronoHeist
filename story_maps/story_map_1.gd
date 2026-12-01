@@ -101,7 +101,7 @@ func _game_over():
 	_frame_whole_map()
 	ending_stats.pass_stats(100, 
 		artifacts_collected, 
-		round_number - 1, 
+		round_number, 
 		score)
 	while game_over_sequence_started:
 		_remove_ghosts()
