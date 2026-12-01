@@ -17,9 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://obvw8asgsllh" path="res://assets/artifacts/museum_artifacts/bust_2.png" id="12_t5mto"]
 [ext_resource type="Texture2D" uid="uid://drawjyxnh4xod" path="res://assets/artifacts/museum_artifacts/bust_3.png" id="13_kp4a6"]
 [ext_resource type="Texture2D" uid="uid://myuc584siqph" path="res://assets/artifacts/museum_artifacts/stone_1.png" id="14_noxxs"]
-[ext_resource type="Texture2D" path="res://assets/artifacts/artifact_item_freddy.png" id="15_cuvbl"]
 [ext_resource type="Texture2D" uid="uid://ctfpocei6lm8" path="res://assets/artifacts/museum_artifacts/stone_1_small.png" id="15_t00p4"]
-[ext_resource type="Texture2D" path="res://assets/artifacts/artifact_item_freddy_small.png" id="16_1hh72"]
 [ext_resource type="Texture2D" uid="uid://d4ibu03ydsbme" path="res://assets/artifacts/museum_artifacts/stone_2.png" id="16_cs4w6"]
 [ext_resource type="Texture2D" uid="uid://47fjlc2qtuys" path="res://assets/artifacts/museum_artifacts/sword_5.png" id="17_pk6lh"]
 [ext_resource type="Texture2D" uid="uid://f4srx27jg3to" path="res://assets/artifacts/museum_artifacts/sword_1_small.png" id="18_s6nds"]
@@ -632,6 +630,12 @@ terrain_set_0/terrain_2/name = "Terrain 2"
 terrain_set_0/terrain_2/color = Color(0.0980843, 0.107458, 0.0312721, 1)
 sources/1 = SubResource("TileSetAtlasSource_m5cqm")
 
+[sub_resource type="Resource" id="Resource_8o3kn"]
+metadata/__load_path__ = "res://assets/artifacts/artifact_item_freddy.png"
+
+[sub_resource type="Resource" id="Resource_e4ekw"]
+metadata/__load_path__ = "res://assets/artifacts/artifact_item_freddy_small.png"
+
 [node name="Museum" type="Node2D"]
 script = ExtResource("1_nk7de")
 
@@ -720,8 +724,8 @@ points = 100
 
 [node name="Artifact10" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(608, 1855)
-artifact_texture = ExtResource("15_cuvbl")
-mini_artifact_texture = ExtResource("16_1hh72")
+artifact_texture = SubResource("Resource_8o3kn")
+mini_artifact_texture = SubResource("Resource_e4ekw")
 points = 100
 
 [node name="Artifact6" parent="map/artifacts" instance=ExtResource("8_vj008")]
@@ -917,6 +921,7 @@ position = Vector2(238, -83)
 script = ExtResource("30_5jojn")
 
 [node name="MainCamera" type="Camera2D" parent="Player"]
+zoom = Vector2(2, 2)
 script = ExtResource("9_m5cqm")
 
 [node name="Portal" parent="." instance=ExtResource("31_0dqsq")]
