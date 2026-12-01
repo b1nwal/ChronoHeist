@@ -2,6 +2,12 @@ extends Node2D
 
 var playerPast_scene := preload("uid://ds72i60gi80dp")
 
+@export var map_size : Vector2
+@export var map_center : Vector2
+
+#@export var map_size := Vector2(3008, 2816)
+#@export var map_center := Vector2(1504, 1408)
+
 @onready var round_timer := $map/RoundTimer
 @onready var hud := $HUD
 @onready var player := $Player
@@ -24,7 +30,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
-var artifacts_required : int = 2
+var artifacts_required : int = 5
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -191,8 +197,6 @@ func _frame_killer(observer) -> void:
 func _frame_whole_map() -> void:
 	camera.set_process(false)
 	player.hide()
-	var map_size := Vector2(3008, 2816)
-	var map_center := Vector2(1504, 1408)
 	var vp := get_viewport_rect().size
 	var z: float = min(vp.x / map_size.x, vp.y / map_size.y)
 	# tween camera to zoom out onto the map
