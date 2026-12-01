@@ -476,6 +476,7 @@ visible = false
 modulate = Color(1, 1, 1, 0.85)
 top_level = true
 z_index = 20
+material = ExtResource("1_8g4q3")
 scale = Vector2(2, 2)
 texture = ExtResource("83_indicator")
 
@@ -555,6 +556,7 @@ volume = 0.1
 
 [node name="ItemSprite" type="Sprite2D" parent="."]
 z_index = 13
+material = ExtResource("1_8g4q3")
 scale = Vector2(2, 2)
 offset = Vector2(0, -19.5)
 
