@@ -677,11 +677,41 @@ position = Vector2(609, 2911)
 
 [node name="playerspawns" type="Node2D" parent="map"]
 
+[node name="playerspawn12" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2930, 2111)
+
+[node name="playerspawn11" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1063, 1474)
+
+[node name="playerspawn10" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(144, 1463)
+
+[node name="playerspawn9" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(3255, 2110)
+
+[node name="playerspawn8" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2932, 63)
+
+[node name="playerspawn7" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(2373, 69)
+
+[node name="playerspawn6" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(3255, 79)
+
+[node name="playerspawn5" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1224, 51)
+
+[node name="playerspawn4" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(1003, 2808)
+
+[node name="playerspawn3" type="Marker2D" parent="map/playerspawns"]
+position = Vector2(211, 2805)
+
 [node name="playerspawn2" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(169, 1242)
+position = Vector2(148, 837)
 
 [node name="playerspawn" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(1081, 1222)
+position = Vector2(1084, 834)
 
 [node name="artifacts" type="Node2D" parent="map"]
 position = Vector2(0, 1)
