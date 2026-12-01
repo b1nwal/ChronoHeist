@@ -110,6 +110,7 @@ func _game_over():
 		_set_physics_process(false)
 		await get_tree().create_timer(3).timeout
 		_set_physics_process(true)
+		player.pause(true)
 		await get_tree().create_timer(30).timeout
 
 # randomly places a portal that is not the player spawn
