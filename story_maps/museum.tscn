@@ -1,14 +1,14 @@
-[gd_scene load_steps=126 format=4 uid="uid://hwe75gv62fnh"]
+[gd_scene load_steps=127 format=4 uid="uid://hwe75gv62fnh"]
 
 [ext_resource type="Script" uid="uid://bnpho2bx12yg6" path="res://story_maps/story_map_1.gd" id="1_nk7de"]
 [ext_resource type="Texture2D" uid="uid://bepi6ltg0wa5t" path="res://assets/map_background/museum_tiles.png" id="2_66tvp"]
+[ext_resource type="Texture2D" uid="uid://b7adgr6p3orwa" path="res://assets/map_background/museum_background.png" id="3_rdqbw"]
 [ext_resource type="Texture2D" uid="uid://bowduym7q4y16" path="res://assets/artifacts/museum_artifacts/crystal_1.png" id="5_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://njqs0nf28y5" path="res://assets/artifacts/museum_artifacts/crystal_1_small.png" id="6_b4qty"]
 [ext_resource type="Texture2D" uid="uid://c1o7bcvbkg1qw" path="res://assets/artifacts/museum_artifacts/lobster_2.png" id="7_v408k"]
-[ext_resource type="Texture2D" uid="uid://b35eeeqh6pcs8" path="res://assets/map_background/map_layout_bg.png" id="7_wsqu0"]
 [ext_resource type="Texture2D" uid="uid://ce1lxecw57o4b" path="res://assets/artifacts/museum_artifacts/lobster_1.png" id="8_82f8w"]
 [ext_resource type="PackedScene" uid="uid://bgn2qmn7p2qxf" path="res://game_objects/artifact.tscn" id="8_vj008"]
-[ext_resource type="Script" uid="uid://ciwpvo3i3t3w0" path="res://UI/main_camera.gd" id="9_m5cqm"]
+[ext_resource type="Script" path="res://UI/main_camera.gd" id="9_m5cqm"]
 [ext_resource type="Texture2D" uid="uid://sr8qboy7fjwj" path="res://assets/artifacts/museum_artifacts/lobster_1_small.png" id="9_v408k"]
 [ext_resource type="Texture2D" uid="uid://ccusgtpetqcy0" path="res://assets/artifacts/museum_artifacts/bracelet_3.png" id="10_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://d2miw70vgbnxq" path="res://assets/artifacts/museum_artifacts/bust_1.png" id="10_xv65m"]
@@ -45,6 +45,7 @@
 [ext_resource type="Texture2D" uid="uid://betuv87te8yis" path="res://assets/artifacts/museum_artifacts/book_4.png" id="30_k6pln"]
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="31_0dqsq"]
 [ext_resource type="PackedScene" uid="uid://ble0wamj0w0l0" path="res://UI/hud.tscn" id="32_rdqbw"]
+[ext_resource type="Texture2D" uid="uid://b2q60yilhtw1k" path="res://assets/artifacts/museum_artifacts/bracelet_1.png" id="34_ndciq"]
 [ext_resource type="Texture2D" uid="uid://co1pyd2f6y0fx" path="res://assets/artifacts/museum_artifacts/necklace_1.png" id="34_v5qio"]
 [ext_resource type="Texture2D" uid="uid://c5ifm8v23670v" path="res://assets/artifacts/museum_artifacts/necklace_1_small.png" id="35_0ebx2"]
 [ext_resource type="Texture2D" uid="uid://f2hkoe2jk3jb" path="res://assets/artifacts/museum_artifacts/sword_4.png" id="35_8o3kn"]
@@ -56,10 +57,10 @@
 [ext_resource type="Texture2D" uid="uid://djgh552v58xu5" path="res://assets/artifacts/museum_artifacts/bracelet_2.png" id="38_bwqjx"]
 [ext_resource type="Texture2D" uid="uid://cyehomlvxschh" path="res://assets/artifacts/museum_artifacts/painting_3.png" id="38_fjtc5"]
 [ext_resource type="Texture2D" uid="uid://b26x6a5okj4y2" path="res://assets/artifacts/museum_artifacts/painting_4.png" id="39_8o3kn"]
-[ext_resource type="PackedScene" path="res://game_objects/artifact_statue.tscn" id="42_8o3kn"]
+[ext_resource type="PackedScene" uid="uid://bga3s1ntuybbg" path="res://game_objects/artifact_statue.tscn" id="42_8o3kn"]
 [ext_resource type="Texture2D" uid="uid://x04itxu33a4x" path="res://assets/artifacts/museum_artifacts/crystal_2.png" id="43_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://dy7w0piljfm6b" path="res://assets/artifacts/museum_artifacts/statue_2.png" id="44_2e6a2"]
-[ext_resource type="PackedScene" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
+[ext_resource type="PackedScene" uid="uid://daxpfdwxk5kjc" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
 [ext_resource type="PackedScene" uid="uid://025ihoscgw1q" path="res://game_objects/artifact_painting.tscn" id="52_v4yan"]
 [ext_resource type="Texture2D" uid="uid://d4fo26tc5i86t" path="res://assets/artifacts/stand_4.png" id="55_rdqbw"]
 [ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="63_rdqbw"]
@@ -657,26 +658,14 @@ tile_set = SubResource("TileSet_v55ai")
 
 [node name="Background" type="Node2D" parent="map"]
 
-[node name="Map-layoutBg2" type="Sprite2D" parent="map/Background"]
-z_index = -11
-position = Vector2(4728, 1408)
-scale = Vector2(2.05319, 2.20455)
-texture = ExtResource("7_wsqu0")
-
-[node name="Map-layoutBg3" type="Sprite2D" parent="map/Background"]
-z_index = -11
-position = Vector2(-1696, 1408)
-scale = Vector2(2, 2.20455)
-texture = ExtResource("7_wsqu0")
-
 [node name="Map-layoutBg" type="Sprite2D" parent="map/Background"]
 z_index = -11
-position = Vector2(1496, 1408)
+position = Vector2(1907, 1610)
 scale = Vector2(2, 1.964)
-texture = ExtResource("7_wsqu0")
+texture = ExtResource("3_rdqbw")
 
 [node name="extraction_point" type="Marker2D" parent="map"]
-position = Vector2(609, 2911)
+position = Vector2(609, 2890)
 
 [node name="playerspawns" type="Node2D" parent="map"]
 
@@ -684,10 +673,10 @@ position = Vector2(609, 2911)
 position = Vector2(2930, 2111)
 
 [node name="playerspawn11" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(1063, 1474)
+position = Vector2(1064, 1461)
 
 [node name="playerspawn10" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(144, 1463)
+position = Vector2(137, 1459)
 
 [node name="playerspawn9" type="Marker2D" parent="map/playerspawns"]
 position = Vector2(3255, 2110)
@@ -699,7 +688,7 @@ position = Vector2(2932, 63)
 position = Vector2(2373, 69)
 
 [node name="playerspawn6" type="Marker2D" parent="map/playerspawns"]
-position = Vector2(3255, 79)
+position = Vector2(3288, 192)
 
 [node name="playerspawn5" type="Marker2D" parent="map/playerspawns"]
 position = Vector2(1224, 51)
@@ -720,11 +709,11 @@ position = Vector2(1084, 834)
 position = Vector2(0, 1)
 
 [node name="Artifact3" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(992, 991)
+position = Vector2(926, 987)
 empty_stand_texture = ExtResource("14_e4ekw")
-artifact_texture = ExtResource("5_qvm3c")
-mini_artifact_texture = ExtResource("6_b4qty")
-points = 100
+artifact_texture = ExtResource("35_8o3kn")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 150
 
 [node name="Artifact2" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(704, 927)
@@ -739,45 +728,45 @@ mini_artifact_texture = ExtResource("9_v408k")
 points = 100
 
 [node name="Artifact11" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(196, 1023)
+position = Vector2(213, 1064)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("10_qvm3c")
 mini_artifact_texture = ExtResource("11_ayqj2")
-points = 100
+points = 150
 
 [node name="Artifact4" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 1683)
+position = Vector2(194, 1705)
 artifact_texture = ExtResource("10_xv65m")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact5" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 1932)
+position = Vector2(194, 1953)
 artifact_texture = ExtResource("12_t5mto")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact10" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(608, 1855)
+position = Vector2(608, 1893)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("15_cuvbl")
 mini_artifact_texture = ExtResource("16_1hh72")
-points = 100
+points = 250
 
 [node name="Artifact6" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(194, 2177)
+position = Vector2(194, 2190)
 artifact_texture = ExtResource("13_kp4a6")
 mini_artifact_texture = ExtResource("11_t5mto")
 points = 100
 
 [node name="Artifact7" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1016, 1683)
+position = Vector2(1016, 1704)
 artifact_texture = ExtResource("14_noxxs")
 mini_artifact_texture = ExtResource("15_t00p4")
 points = 100
 
 [node name="Artifact8" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1016, 1932)
+position = Vector2(1016, 1941)
 artifact_texture = ExtResource("16_cs4w6")
 mini_artifact_texture = ExtResource("15_t00p4")
 points = 100
@@ -795,32 +784,30 @@ mini_artifact_texture = ExtResource("26_8yj07")
 points = 100
 
 [node name="Artifact28" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1322, 976)
+position = Vector2(1622, 974)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("30_k6pln")
 mini_artifact_texture = ExtResource("28_fcb4d")
-points = 100
+points = 200
 
 [node name="Artifact30" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1267, 171)
-empty_stand_texture = ExtResource("14_e4ekw")
+position = Vector2(1408, 388)
 artifact_texture = ExtResource("27_jyrlb")
 mini_artifact_texture = ExtResource("28_fcb4d")
 points = 100
 
 [node name="Artifact31" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1854, 171)
-empty_stand_texture = ExtResource("14_e4ekw")
+position = Vector2(1724, 386)
 artifact_texture = ExtResource("29_qvm3c")
 mini_artifact_texture = ExtResource("28_fcb4d")
 points = 100
 
 [node name="Artifact29" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(1571, 976)
+position = Vector2(1332, 973)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("29_b4qty")
 mini_artifact_texture = ExtResource("28_fcb4d")
-points = 100
+points = 150
 
 [node name="Artifact19" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2340, 1952)
@@ -843,15 +830,15 @@ points = 100
 [node name="Artifact26" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(3026, 1407)
 empty_stand_texture = ExtResource("14_e4ekw")
-artifact_texture = ExtResource("29_svc6p")
-mini_artifact_texture = ExtResource("26_8yj07")
+artifact_texture = ExtResource("5_qvm3c")
+mini_artifact_texture = ExtResource("6_b4qty")
 points = 100
 
 [node name="Artifact36" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2057, 1060)
 empty_stand_texture = ExtResource("14_e4ekw")
-artifact_texture = ExtResource("35_8o3kn")
-mini_artifact_texture = ExtResource("18_s6nds")
+artifact_texture = ExtResource("43_qvm3c")
+mini_artifact_texture = ExtResource("6_b4qty")
 points = 100
 
 [node name="Artifact37" parent="map/artifacts" instance=ExtResource("8_vj008")]
@@ -859,7 +846,7 @@ position = Vector2(2331, 1639)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("36_e4ekw")
 mini_artifact_texture = ExtResource("6_b4qty")
-points = 100
+points = 200
 
 [node name="Artifact38" parent="map/artifacts" instance=ExtResource("42_8o3kn")]
 position = Vector2(2654, 659)
@@ -870,32 +857,32 @@ position = Vector2(217, 2492)
 points = 100
 
 [node name="Artifact22" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2078, 2764)
+position = Vector2(2723, 2764)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("34_v5qio")
 mini_artifact_texture = ExtResource("35_0ebx2")
-points = 100
+points = 300
 
 [node name="Artifact23" parent="map/artifacts" instance=ExtResource("8_vj008")]
 position = Vector2(2270, 2764)
 empty_stand_texture = ExtResource("14_e4ekw")
-artifact_texture = ExtResource("43_qvm3c")
-mini_artifact_texture = ExtResource("6_b4qty")
-points = 100
+artifact_texture = ExtResource("34_ndciq")
+mini_artifact_texture = ExtResource("11_ayqj2")
+points = 250
 
 [node name="Artifact24" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2463, 2764)
+position = Vector2(2530, 2764)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("36_3xgb7")
 mini_artifact_texture = ExtResource("35_0ebx2")
-points = 100
+points = 300
 
 [node name="Artifact25" parent="map/artifacts" instance=ExtResource("8_vj008")]
-position = Vector2(2647, 2764)
+position = Vector2(2085, 2764)
 empty_stand_texture = ExtResource("14_e4ekw")
 artifact_texture = ExtResource("38_bwqjx")
 mini_artifact_texture = ExtResource("11_ayqj2")
-points = 100
+points = 250
 
 [node name="Artifact27" parent="map/artifacts" instance=ExtResource("52_v4yan")]
 position = Vector2(3262, 551)
@@ -904,13 +891,13 @@ mini_artifact_texture = ExtResource("36_feudu")
 points = 100
 
 [node name="Artifact35" parent="map/artifacts" instance=ExtResource("52_v4yan")]
-position = Vector2(3176, 39)
+position = Vector2(3190, 39)
 artifact_texture = ExtResource("37_fjtc5")
 mini_artifact_texture = ExtResource("36_feudu")
 points = 100
 
 [node name="Artifact40" parent="map/artifacts" instance=ExtResource("52_v4yan")]
-position = Vector2(2140, 37)
+position = Vector2(2096, 37)
 artifact_texture = ExtResource("35_hhfcd")
 mini_artifact_texture = ExtResource("36_feudu")
 points = 100
@@ -922,44 +909,50 @@ mini_artifact_texture = ExtResource("36_feudu")
 points = 100
 
 [node name="Artifact32" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
-position = Vector2(2600, 2464)
+position = Vector2(2398, 2464)
 artifact_texture = ExtResource("29_cjjvs")
 mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
+points = 200
 
 [node name="Artifact33" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
 position = Vector2(2796, 2462)
 empty_stand_texture = ExtResource("55_rdqbw")
 artifact_texture = ExtResource("28_4qbjs")
 mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
+points = 150
 
 [node name="Artifact34" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
-position = Vector2(2379, 2461)
+position = Vector2(2603, 2461)
 empty_stand_texture = ExtResource("55_rdqbw")
 artifact_texture = ExtResource("26_nk7de")
 mini_artifact_texture = ExtResource("27_e7v2n")
-points = 100
+points = 150
 
 [node name="Artifact42" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
-position = Vector2(2259, 2241)
+position = Vector2(2077, 2241)
 empty_stand_texture = ExtResource("55_rdqbw")
 artifact_texture = ExtResource("23_ayqj2")
 mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
+points = 150
+
+[node name="Artifact45" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
+position = Vector2(2275, 2241)
+artifact_texture = ExtResource("17_pk6lh")
+mini_artifact_texture = ExtResource("18_s6nds")
+points = 200
 
 [node name="Artifact43" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
 position = Vector2(2685, 2241)
 empty_stand_texture = ExtResource("55_rdqbw")
 artifact_texture = ExtResource("23_1hh72")
 mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
+points = 150
 
 [node name="Artifact44" parent="map/artifacts" instance=ExtResource("52_0dqsq")]
 position = Vector2(2481, 2241)
 artifact_texture = ExtResource("25_uwbw0")
 mini_artifact_texture = ExtResource("18_s6nds")
-points = 100
+points = 200
 
 [node name="mapdimmer" type="CanvasModulate" parent="map"]
 color = Color(0.575081, 0.605724, 0.662387, 1)
