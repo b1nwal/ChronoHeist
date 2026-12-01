@@ -24,7 +24,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
-var artifacts_required : int = 5
+var artifacts_required : int = 2
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -34,6 +34,7 @@ func _ready() -> void:
 	_new_round()
 	hud.update_quest_progress(artifacts_collected, artifacts_required)
 	player.set_extraction_open(false)
+	extraction_node.update_unlock(false, artifacts_collected, artifacts_required)
 
 # _process function. handles anything that requires checks over the course of the round
 func _process(delta: float) -> void:
@@ -57,6 +58,7 @@ func _new_round() -> void:
 	await get_tree().create_timer(3).timeout
 	_set_physics_process(true)
 	_check_game_rules()
+	extraction_node.update_unlock(extraction_open, artifacts_collected, artifacts_required)
 	player.animate_invicibility()
 	hud.hide_ready()
 	round_timer.paused = false

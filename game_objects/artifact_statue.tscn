@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://bga3s1ntuybbg"]
+[gd_scene load_steps=10 format=3 uid="uid://dxgh7yjta8vc"]
 
 [ext_resource type="Script" uid="uid://4wu0lvi7i2rf" path="res://game_objects/artifact.gd" id="1_n4m0p"]
 [ext_resource type="Texture2D" uid="uid://brevly4ho4vwj" path="res://assets/artifacts/museum_artifacts/statue_1.png" id="2_8q57s"]
