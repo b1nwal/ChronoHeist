@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://025ihoscgw1q"]
+[gd_scene load_steps=11 format=3 uid="uid://025ihoscgw1q"]
 
 [ext_resource type="Script" uid="uid://4wu0lvi7i2rf" path="res://game_objects/artifact.gd" id="1_7h7af"]
 [ext_resource type="Texture2D" uid="uid://brevly4ho4vwj" path="res://assets/artifacts/museum_artifacts/statue_1.png" id="2_lwgdd"]
@@ -6,6 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://bd6pt7tja3u1w" path="res://assets/artifacts/greek_pillar.png" id="4_gwqt6"]
 [ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="5_jreq8"]
 [ext_resource type="Texture2D" uid="uid://b26x6a5okj4y2" path="res://assets/artifacts/museum_artifacts/painting_4.png" id="5_lwgdd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lwgdd"]
+size = Vector2(25.5, 14)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_02tqw"]
 size = Vector2(128, 256)
@@ -50,6 +53,16 @@ z_index = 3
 position = Vector2(0, -46)
 scale = Vector2(2, 2)
 texture = ExtResource("4_gwqt6")
+
+[node name="PedestalHitbox" type="StaticBody2D" parent="."]
+position = Vector2(0, -134)
+scale = Vector2(2, 2)
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PedestalHitbox"]
+z_index = 3
+position = Vector2(-0.5, 36)
+shape = SubResource("RectangleShape2D_lwgdd")
 
 [node name="DetectionHitbox" type="Area2D" parent="."]
 position = Vector2(0, -44)
