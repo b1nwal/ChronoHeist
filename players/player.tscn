@@ -47,7 +47,6 @@
 [ext_resource type="Texture2D" uid="uid://byfjw2oakafpy" path="res://assets/particles/particle_effects21.png" id="21_e3gaa"]
 [ext_resource type="Texture2D" uid="uid://cu7522gkm636e" path="res://assets/thief/holding_artifact/thief_side_left_holding_small3.png" id="22_2ggna"]
 [ext_resource type="Texture2D" uid="uid://btgxu3gob28fi" path="res://assets/particles/particle_effects22.png" id="22_fjrxw"]
-[ext_resource type="Texture2D" uid="uid://377xapsjvqhv" path="res://assets/lights/flashlight.png" id="22_tintf"]
 [ext_resource type="Texture2D" uid="uid://ckpcqrutevedv" path="res://assets/particles/particle_effects23.png" id="23_g1a3d"]
 [ext_resource type="Script" uid="uid://b7j7ijdgqb8aa" path="res://players/playerSoundManager.gd" id="23_qhuue"]
 [ext_resource type="Texture2D" uid="uid://dx28t6anrf2tp" path="res://assets/thief/holding_artifact/thief_side_left_holding_small4.png" id="23_tqeue"]
@@ -78,6 +77,7 @@
 [ext_resource type="Texture2D" uid="uid://bftdmfims4ctr" path="res://assets/thief/holding_artifact/thief_side_left_holding_small1.png" id="46_lvll6"]
 [ext_resource type="Texture2D" uid="uid://ccyx7hpdglfy4" path="res://assets/thief/thief_side_right1.png" id="47_62rcy"]
 [ext_resource type="Texture2D" uid="uid://tdtfhymhdxbl" path="res://assets/thief/holding_artifact/thief_side_right_holding_small1.png" id="48_elccj"]
+[ext_resource type="Texture2D" uid="uid://cy1unryxxtsxe" path="res://assets/test_placeholders/flash.png" id="78_5n6mx"]
 [ext_resource type="Script" uid="uid://3r1tlerdft6x" path="res://players/dash.gd" id="81_lvll6"]
 [ext_resource type="Script" uid="uid://d2ghvf2vpybrn" path="res://players/flash.gd" id="82_62rcy"]
 [ext_resource type="Texture2D" uid="uid://bhh7xq8r5o3fk" path="res://assets/hud_ui/e_button.png" id="83_indicator"]
@@ -525,11 +525,6 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionRange"]
 shape = SubResource("CircleShape2D_ps8ke")
 
-[node name="FlashLight" type="PointLight2D" parent="."]
-position = Vector2(3, 0)
-shadow_enabled = true
-texture = ExtResource("22_tintf")
-
 [node name="audioListener" type="FmodListener2D" parent="."]
 
 [node name="playerSounds" type="Node2D" parent="."]
@@ -576,3 +571,10 @@ script = ExtResource("81_lvll6")
 
 [node name="Flash" type="Node" parent="."]
 script = ExtResource("82_62rcy")
+
+[node name="FlashLight" type="PointLight2D" parent="."]
+position = Vector2(0, -1)
+scale = Vector2(0.564568, 0.555455)
+shadow_enabled = true
+texture = ExtResource("78_5n6mx")
+offset = Vector2(237.323, -6.0089)

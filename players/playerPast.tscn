@@ -20,7 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://buf41pwlys52f" path="res://assets/thief/past_thief/thief_side_right3.png" id="17_xt6un"]
 [ext_resource type="Texture2D" uid="uid://cikdkwfnoxoh2" path="res://assets/thief/past_thief/thief_side_right4.png" id="18_88ni0"]
 [ext_resource type="Texture2D" uid="uid://da7lvdhqn7a5a" path="res://assets/thief/past_thief/thief_side_right5.png" id="19_plf0p"]
-[ext_resource type="Texture2D" uid="uid://377xapsjvqhv" path="res://assets/lights/flashlight.png" id="22_om0np"]
+[ext_resource type="Texture2D" uid="uid://cy1unryxxtsxe" path="res://assets/test_placeholders/flash.png" id="21_w2tga"]
 [ext_resource type="Script" uid="uid://b7j7ijdgqb8aa" path="res://players/playerSoundManager.gd" id="23_qrs7w"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3c3q8"]
@@ -134,9 +134,10 @@ sprite_frames = SubResource("SpriteFrames_n48rb")
 animation = &"walk_forward"
 
 [node name="FlashLight" type="PointLight2D" parent="."]
-position = Vector2(3, 0)
+scale = Vector2(0.605405, 0.611034)
 shadow_enabled = true
-texture = ExtResource("22_om0np")
+texture = ExtResource("21_w2tga")
+offset = Vector2(236, -8)
 
 [node name="playerSounds" type="Node2D" parent="."]
 script = ExtResource("23_qrs7w")
