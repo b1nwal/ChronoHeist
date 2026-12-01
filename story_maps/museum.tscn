@@ -1,4 +1,4 @@
-[gd_scene load_steps=125 format=4 uid="uid://hwe75gv62fnh"]
+[gd_scene load_steps=126 format=4 uid="uid://hwe75gv62fnh"]
 
 [ext_resource type="Script" uid="uid://bnpho2bx12yg6" path="res://story_maps/story_map_1.gd" id="1_nk7de"]
 [ext_resource type="Texture2D" uid="uid://bepi6ltg0wa5t" path="res://assets/map_background/museum_tiles.png" id="2_66tvp"]
@@ -62,6 +62,7 @@
 [ext_resource type="PackedScene" uid="uid://daxpfdwxk5kjc" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
 [ext_resource type="PackedScene" uid="uid://draufb0d267x2" path="res://game_objects/artifact_painting.tscn" id="52_v4yan"]
 [ext_resource type="Texture2D" uid="uid://d4fo26tc5i86t" path="res://assets/artifacts/stand_4.png" id="55_rdqbw"]
+[ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="63_rdqbw"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_66tvp"]
 polygon = PackedVector2Array(-16, 7.88611, 16, 8.23661, 16, 16, -16, 16)
@@ -946,6 +947,8 @@ script = ExtResource("9_m5cqm")
 [node name="Portal" parent="." instance=ExtResource("31_0dqsq")]
 
 [node name="HUD" parent="." instance=ExtResource("32_rdqbw")]
+
+[node name="EndingStats" parent="." instance=ExtResource("63_rdqbw")]
 
 [connection signal="exit_point_reached" from="Player" to="." method="_on_exit_reached"]
 [connection signal="extraction_point_reached" from="Player" to="." method="_on_extraction_reached"]
