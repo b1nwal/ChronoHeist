@@ -374,6 +374,16 @@ tab_size = 0
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
+[node name="Score" type="RichTextLabel" parent="."]
+offset_left = 753.0
+offset_top = 390.0
+offset_right = 1242.0
+offset_bottom = 456.0
+theme_override_fonts/normal_font = ExtResource("9_8367x")
+theme_override_font_sizes/normal_font_size = 60
+text = "HIGHSCORE:101"
+horizontal_alignment = 1
+
 [node name="LevelSelect" type="Node2D" parent="."]
 position = Vector2(-501, -673)
 
@@ -381,10 +391,9 @@ position = Vector2(-501, -673)
 z_index = 1
 position = Vector2(1693, 1225)
 metadata/scene = ExtResource("8_8367x")
-metadata/name = "ENDLESS"
+metadata/name = "Endless"
 
-[node name="NotEndless" parent="LevelSelect" instance=ExtResource("6_qfux7")]
-z_index = 1
+[node name="Museum" parent="LevelSelect" instance=ExtResource("6_qfux7")]
 position = Vector2(1502, 1157)
 metadata/scene = ExtResource("10_8v3m6")
-metadata/name = "LEVEL 1"
+metadata/name = "Museum"

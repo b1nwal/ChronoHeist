@@ -2,6 +2,12 @@ extends Node2D
 
 var playerPast_scene := preload("uid://ds72i60gi80dp")
 
+@export var map_size : Vector2
+@export var map_center: Vector2
+	
+	#var map_size := Vector2(3008, 2816)
+	#var map_center := Vector2(1504, 1408)
+
 @onready var round_timer := $map/RoundTimer
 @onready var hud := $HUD
 @onready var player := $Player
@@ -21,12 +27,14 @@ var portal_position : Vector2
 var score : int
 var game_over_sequence_started : bool = false
 var round_number : int = 0
+var artifacts_collected : int = 0
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
 func _ready() -> void:
 	randomize()
 	_initialize_spawns()
+	hud.update_quest_progress(artifacts_collected, 0)
 	_new_round()
 
 # _process function. handles anything that requires checks over the course of the round
@@ -41,6 +49,9 @@ func _new_round() -> void:
 	round_number += 1
 	round_timer.start()
 	round_timer.paused = true
+	hud.update_ready("ENDLESS\nSteal as much as you can!")
+	hud.update_quest_progress(artifacts_collected, 0)
+	hud.show_ready()
 	_place_artifact()
 	_place_portal()
 	_spawn_ghosts()
@@ -48,6 +59,7 @@ func _new_round() -> void:
 	_set_physics_process(false)
 	_set_invincibility(true)
 	await get_tree().create_timer(3).timeout
+	hud.hide_ready()
 	_set_physics_process(true)
 	player.animate_invicibility()
 	round_timer.paused = false
@@ -87,7 +99,9 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
-	ending_stats.pass_stats(100, 100, round_number - 1, score)
+	Data.get_node("LevelData").update_score("EndlessData",score,futures)
+	Data.get_node("PlayerData").update_score(score)
+	ending_stats.pass_stats(100, artifacts_collected, round_number, score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()
@@ -95,6 +109,7 @@ func _game_over():
 		_set_physics_process(false)
 		await get_tree().create_timer(3).timeout
 		_set_physics_process(true)
+		player.pause(true)
 		await get_tree().create_timer(30).timeout
 
 # randomly places a portal that is not the player spawn
@@ -142,7 +157,8 @@ func _set_invincibility(status : bool) -> void:
 
 # takes boolean. sets the physics process of players and ghosts to true or false
 func _set_physics_process(status : bool) -> void:
-	player.set_physics_process(status)
+	#player.set_physics_process(status)
+	player.pause(!status)
 	for past_player in past_players:
 		if is_instance_valid(past_player):
 			past_player.set_physics_process(status)
@@ -169,8 +185,7 @@ func _frame_killer(observer) -> void:
 func _frame_whole_map() -> void:
 	camera.set_process(false)
 	player.hide()
-	var map_size := Vector2(3008, 2816)
-	var map_center := Vector2(1504, 1408)
+	
 	var vp := get_viewport_rect().size
 	var z: float = min(vp.x / map_size.x, vp.y / map_size.y)
 	# tween camera to zoom out onto the map
@@ -189,7 +204,9 @@ func _on_exit_reached() -> void:
 # adds new score
 func _on_score_added(points) -> void:
 	score += points
+	artifacts_collected += 1
 	hud.update_score(score)
+	hud.update_quest_progress(artifacts_collected, 0)
 
 # if you are spotted run the game over function
 func _on_spotted(observer, target) -> void:

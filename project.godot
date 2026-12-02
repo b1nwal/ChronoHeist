@@ -42,6 +42,7 @@ buses/default_bus_layout="res://Audio/default_bus_layout.tres"
 
 FmodManager="*res://addons/fmod/FmodManager.gd"
 MainAudio="*res://Audio/mainAudio.tscn"
+Data="*res://game_objects/util/data.tscn"
 
 [display]
 

@@ -2,6 +2,12 @@ extends Node2D
 
 var playerPast_scene := preload("uid://ds72i60gi80dp")
 
+@export var map_size : Vector2
+@export var map_center : Vector2
+
+#@export var map_size := Vector2(3008, 2816)
+#@export var map_center := Vector2(1504, 1408)
+
 @onready var round_timer := $map/RoundTimer
 @onready var hud := $HUD
 @onready var player := $Player
@@ -24,7 +30,7 @@ var game_over_sequence_started : bool = false
 var extraction_open : bool = false
 var round_number : int = 0
 var artifacts_collected : int = 0
-var artifacts_required : int = 2
+var artifacts_required : int = 5
 var white_flash : ColorRect = ColorRect.new()
 
 # initializes the game at the very beginning
@@ -34,6 +40,7 @@ func _ready() -> void:
 	_new_round()
 	hud.update_quest_progress(artifacts_collected, artifacts_required)
 	player.set_extraction_open(false)
+	extraction_node.update_unlock(false, artifacts_collected, artifacts_required)
 
 # _process function. handles anything that requires checks over the course of the round
 func _process(delta: float) -> void:
@@ -57,6 +64,7 @@ func _new_round() -> void:
 	await get_tree().create_timer(3).timeout
 	_set_physics_process(true)
 	_check_game_rules()
+	extraction_node.update_unlock(extraction_open, artifacts_collected, artifacts_required)
 	player.animate_invicibility()
 	hud.hide_ready()
 	round_timer.paused = false
@@ -82,7 +90,7 @@ func _display_round_start_hud():
 	hud.show_ready()
 
 func _check_game_rules():
-	if artifacts_collected >= 2:
+	if artifacts_collected >= artifacts_required:
 		extraction_open = true
 		player.set_extraction_open(true)
 
@@ -99,7 +107,13 @@ func _game_over():
 	round_timer.paused = true
 	await get_tree().create_timer(3).timeout
 	_frame_whole_map()
-	ending_stats.pass_stats(100, 100, round_number - 1, score)
+	Data.get_node("LevelData").update_score("MuseumData",score,futures)
+	Data.get_node("PlayerData").update_score(score)
+	#print(Data.get_node("LevelData").get_score("MuseumData"))
+	ending_stats.pass_stats(100, 
+		artifacts_collected, 
+		round_number, 
+		score)
 	while game_over_sequence_started:
 		_remove_ghosts()
 		_spawn_ghosts()
@@ -107,6 +121,7 @@ func _game_over():
 		_set_physics_process(false)
 		await get_tree().create_timer(3).timeout
 		_set_physics_process(true)
+		player.pause(true)
 		await get_tree().create_timer(30).timeout
 
 # randomly places a portal that is not the player spawn
@@ -154,7 +169,8 @@ func _set_invincibility(status : bool) -> void:
 
 # takes boolean. sets the physics process of players and ghosts to true or false
 func _set_physics_process(status : bool) -> void:
-	player.set_physics_process(status)
+	#player.set_physics_process(status)
+	player.pause(!status)
 	for past_player in past_players:
 		if is_instance_valid(past_player):
 			past_player.set_physics_process(status)
@@ -181,8 +197,6 @@ func _frame_killer(observer) -> void:
 func _frame_whole_map() -> void:
 	camera.set_process(false)
 	player.hide()
-	var map_size := Vector2(3008, 2816)
-	var map_center := Vector2(1504, 1408)
 	var vp := get_viewport_rect().size
 	var z: float = min(vp.x / map_size.x, vp.y / map_size.y)
 	# tween camera to zoom out onto the map
