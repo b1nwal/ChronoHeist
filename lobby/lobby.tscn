@@ -397,6 +397,7 @@ metadata/scene = ExtResource("8_8367x")
 metadata/name = "Endless"
 
 [node name="Museum" parent="LevelSelect" instance=ExtResource("6_qfux7")]
+z_index = 1
 position = Vector2(1502, 1157)
 metadata/scene = ExtResource("10_8v3m6")
 metadata/name = "Museum"
