@@ -1,4 +1,4 @@
-[gd_scene load_steps=40 format=4 uid="uid://7elayt2y1mgn"]
+[gd_scene load_steps=39 format=4 uid="uid://7elayt2y1mgn"]
 
 [ext_resource type="Script" uid="uid://dn1d50r54uxxv" path="res://players/player.gd" id="2_mnguq"]
 [ext_resource type="PackedScene" uid="uid://bw4aphjyapcqh" path="res://players/player.tscn" id="2_uj4ub"]
@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://08mvj2dn5fl4" path="res://game_objects/portal.tscn" id="6_qfux7"]
 [ext_resource type="Shader" uid="uid://120g006rfcf7" path="res://lobby/lobby.gdshader" id="7_oi18d"]
 [ext_resource type="PackedScene" uid="uid://3ce7imqslowc" path="res://endless_maps/endless_map_1.tscn" id="8_8367x"]
-[ext_resource type="Shader" uid="uid://c1ofjcdjeqgic" path="res://lobby/neon_sign.gdshader" id="8_xmwlc"]
+[ext_resource type="Material" uid="uid://cvl3qybnscwsc" path="res://lobby/neonsignshader.tres" id="9_0vncl"]
 [ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="9_8367x"]
 [ext_resource type="PackedScene" uid="uid://hwe75gv62fnh" path="res://story_maps/museum.tscn" id="10_8v3m6"]
 
@@ -261,9 +261,6 @@ size = Vector2(10.5002, 923.25)
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dk04u"]
 polygon = PackedVector2Array(1194, 1715, 1196, 1394, 1208, 1395, 1206, 1703, 2112, 1705, 2112, 814, 1206, 809, 1206, 1391, 1195, 1394, 1195, 799, 2123, 801, 2125, 1714)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_xmwlc"]
-shader = ExtResource("8_xmwlc")
-
 [node name="Lobby" type="Node2D"]
 script = ExtResource("6_4veey")
 
@@ -360,14 +357,14 @@ one_shot = true
 
 [node name="LevelIndicator" type="RichTextLabel" parent="."]
 modulate = Color(0, 0.94902, 1.86275, 1)
-material = SubResource("ShaderMaterial_xmwlc")
+material = ExtResource("9_0vncl")
 offset_left = 840.0
 offset_top = 210.0
 offset_right = 1173.0
 offset_bottom = 424.0
 theme_override_colors/default_color = Color(0, 0.9912, 0.9912, 1)
 theme_override_fonts/normal_font = ExtResource("9_8367x")
-theme_override_font_sizes/normal_font_size = 70
+theme_override_font_sizes/normal_font_size = 45
 text = "PRESS E TO ENTER "
 fit_content = true
 tab_size = 0
@@ -375,14 +372,20 @@ horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="Score" type="RichTextLabel" parent="."]
-offset_left = 753.0
-offset_top = 390.0
-offset_right = 1242.0
-offset_bottom = 456.0
+modulate = Color(0, 0.94902, 1.86275, 1)
+material = ExtResource("9_0vncl")
+offset_left = 1009.0
+offset_top = 432.0
+offset_right = 1342.0
+offset_bottom = 463.0
+theme_override_colors/default_color = Color(0, 0.9912, 0.9912, 1)
 theme_override_fonts/normal_font = ExtResource("9_8367x")
-theme_override_font_sizes/normal_font_size = 60
-text = "HIGHSCORE:101"
+theme_override_font_sizes/normal_font_size = 30
+text = "HIGHSCORE: 101"
+fit_content = true
+tab_size = 0
 horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="LevelSelect" type="Node2D" parent="."]
 position = Vector2(-501, -673)
