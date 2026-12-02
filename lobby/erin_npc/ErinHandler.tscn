@@ -1,0 +1,36 @@
+[gd_scene load_steps=7 format=3 uid="uid://3ig171nxqqdq"]
+
+[ext_resource type="Texture2D" uid="uid://d37k6gpwm6vf1" path="res://assets/erin_npc/erin_handler.png" id="1_2485l"]
+[ext_resource type="Shader" uid="uid://jaqaqpubjlk8" path="res://game_objects/portal_cast.gdshader" id="2_82u4k"]
+[ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="3_8ilt8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2485l"]
+size = Vector2(7, 9.24208)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_2485l"]
+light_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qtrw1"]
+shader = ExtResource("2_82u4k")
+shader_parameter/swirl_speed = 0.7
+shader_parameter/swirl_strength = 2.0
+shader_parameter/color_intensity = 1.5
+shader_parameter/radius = 1.0
+
+[node name="ErinHandler" type="CharacterBody2D"]
+scale = Vector2(2.45, 2.166)
+collision_layer = 2
+
+[node name="Hitbox" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8.17)
+scale = Vector2(2, 1.768)
+shape = SubResource("RectangleShape2D_2485l")
+
+[node name="CharacterSprite" type="Sprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_2485l")
+texture = ExtResource("1_2485l")
+
+[node name="PortalLight" type="PointLight2D" parent="."]
+material = SubResource("ShaderMaterial_qtrw1")
+position = Vector2(-0.816326, 16.1588)
+texture = ExtResource("3_8ilt8")
