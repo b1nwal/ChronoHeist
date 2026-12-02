@@ -6,13 +6,12 @@ const LOBBY_SCENE = preload("uid://7elayt2y1mgn")
 @onready var UI_audio = MainAudio.get_node("UI")
 
 func _ready():
-	music.hold_intro()
+	music.switch_lobby()
 	music.play()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_ENTER or event.keycode == KEY_KP_ENTER:
-			music.release_intro()
 			UI_audio.play_start()
 			get_tree().change_scene_to_packed(LOBBY_SCENE)
 

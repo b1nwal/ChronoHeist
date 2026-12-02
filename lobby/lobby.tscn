@@ -304,57 +304,6 @@ tile_set = SubResource("TileSet_oi18d")
 tile_map_data = PackedByteArray("AAAbAA0AAAABAAIAAAAbAA4AAAABAAMAAAAbAA8AAAABAAIAAAAbABAAAAABAAMAAAAbABEAAAABAAIAAAAcAA4AAAABAAIAAAAcAA8AAAABAAMAAAAcABAAAAABAAIAAAAcABEAAAABAAMAAAAcABIAAAABAAIAAAAdAA8AAAABAAIAAAAdABAAAAABAAMAAAAdABEAAAABAAIAAAAdABIAAAABAAMAAAAdABMAAAABAAIAAAAeABAAAAABAAIAAAAeABEAAAABAAMAAAAeABIAAAABAAIAAAAeABMAAAABAAMAAAAQABMAAAAAAAIAAAAQABQAAQACAAIAAAAQABEAAAAAAAIAAAAQABIAAAAAAAMAAAARABIAAAAAAAMAAAARABMAAAAAAAMAAAARABAAAAAAAAIAAAARABEAAAAAAAIAAAASABEAAAAAAAIAAAASABIAAAAAAAMAAAASAA8AAAAAAAIAAAASABAAAAAAAAMAAAATABAAAAAAAAMAAAATABEAAAAAAAMAAAATAA8AAAAAAAMAAAATAA4AAAAAAAIAAAATAA0AAAAAAAIAAAASAA4AAAAAAAIAAAARAA8AAAAAAAIAAAAQABAAAAAAAAIAAAAdABQAAQABAAAAAAARABQAAQABAAAAAAAQABUAAQACAAMAAAAeABUAAQABAAMAAAAeABkAAQAAAAIAAAAeABoAAQAAAAMAAAAQABoAAQABAAMAAAA=")
 tile_set = SubResource("TileSet_8v3m6")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="Map"]
-visible = false
-collision_layer = 2
-
-[node name="CollisionShape2D62" type="CollisionShape2D" parent="Map/StaticBody2D"]
-position = Vector2(1962.5, 1288.5)
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D63" type="CollisionShape2D" parent="Map/StaticBody2D"]
-position = Vector2(1044, 1289)
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D64" type="CollisionShape2D" parent="Map/StaticBody2D"]
-position = Vector2(1503, 1737)
-rotation = 1.5708
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D65" type="CollisionShape2D" parent="Map/StaticBody2D"]
-position = Vector2(1505, 835)
-rotation = 1.5708
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="rayCollider" type="StaticBody2D" parent="Map"]
-visible = false
-collision_layer = 2
-
-[node name="CollisionShape2D62" type="CollisionShape2D" parent="Map/rayCollider"]
-position = Vector2(1962.5, 1288.5)
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D63" type="CollisionShape2D" parent="Map/rayCollider"]
-position = Vector2(1044, 1289)
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D64" type="CollisionShape2D" parent="Map/rayCollider"]
-position = Vector2(1503, 1737)
-rotation = 1.5708
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="CollisionShape2D65" type="CollisionShape2D" parent="Map/rayCollider"]
-position = Vector2(1505, 835)
-rotation = 1.5708
-shape = SubResource("RectangleShape2D_y7hnh")
-
-[node name="LightOccluders" type="Node2D" parent="Map"]
-visible = false
-
-[node name="LightOccluder2D" type="LightOccluder2D" parent="Map/LightOccluders"]
-position = Vector2(-155, 27)
-occluder = SubResource("OccluderPolygon2D_dk04u")
-
 [node name="mapdimmer" type="CanvasModulate" parent="Map"]
 color = Color(0.215457, 0.23499, 0.271226, 1)
 

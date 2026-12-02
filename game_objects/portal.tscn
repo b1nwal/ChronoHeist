@@ -1,6 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://08mvj2dn5fl4"]
+[gd_scene load_steps=10 format=3 uid="uid://08mvj2dn5fl4"]
 
 [ext_resource type="Texture2D" uid="uid://com23kpi8s6xx" path="res://assets/portals/big_portal1.png" id="1_1m4vp"]
+[ext_resource type="Material" uid="uid://dfdvexhb6pcdi" path="res://players/player_material.tres" id="2_jswsx"]
 [ext_resource type="Texture2D" uid="uid://xk2wss46q787" path="res://assets/portals/big_portal2.png" id="2_sbtev"]
 [ext_resource type="Texture2D" uid="uid://bryth6mxhtkj4" path="res://assets/portals/big_portal3.png" id="3_g46pu"]
 [ext_resource type="Script" uid="uid://orw7pm0catkn" path="res://game_objects/portal.gd" id="4_8214u"]
@@ -41,10 +42,10 @@ event_guid = "{80400fb2-5f5e-42e2-8ab0-655f1d08d1d8}"
 autoplay = true
 
 [node name="PortalVisual" type="AnimatedSprite2D" parent="."]
+material = ExtResource("2_jswsx")
 sprite_frames = SubResource("SpriteFrames_8214u")
 
 [node name="PortalLight" type="PointLight2D" parent="PortalVisual"]
 material = SubResource("ShaderMaterial_jswsx")
-position = Vector2(0, 37)
 scale = Vector2(3, 3)
 texture = ExtResource("4_kcjig")
