@@ -63,7 +63,7 @@
 [ext_resource type="PackedScene" uid="uid://dxgh7yjta8vc" path="res://game_objects/artifact_statue.tscn" id="42_8o3kn"]
 [ext_resource type="Texture2D" uid="uid://x04itxu33a4x" path="res://assets/artifacts/museum_artifacts/crystal_2.png" id="43_qvm3c"]
 [ext_resource type="Texture2D" uid="uid://dy7w0piljfm6b" path="res://assets/artifacts/museum_artifacts/statue_2.png" id="44_2e6a2"]
-[ext_resource type="PackedScene" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
+[ext_resource type="PackedScene" uid="uid://daxpfdwxk5kjc" path="res://game_objects/artifact_alt_stand.tscn" id="52_0dqsq"]
 [ext_resource type="PackedScene" uid="uid://025ihoscgw1q" path="res://game_objects/artifact_painting.tscn" id="52_v4yan"]
 [ext_resource type="Texture2D" uid="uid://d4fo26tc5i86t" path="res://assets/artifacts/stand_4.png" id="55_rdqbw"]
 [ext_resource type="PackedScene" uid="uid://b8oa0nis40q0i" path="res://UI/ending_stats.tscn" id="63_rdqbw"]
