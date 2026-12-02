@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cvl3qybnscwsc"]
+
+[ext_resource type="Shader" uid="uid://c1ofjcdjeqgic" path="res://lobby/neon_sign.gdshader" id="1_hde7g"]
+
+[resource]
+shader = ExtResource("1_hde7g")
