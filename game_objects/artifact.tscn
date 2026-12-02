@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bpoxobhvg682a" path="res://assets/artifacts/old_artifacts/artifact_item_purpleguy.png" id="3_uci8d"]
 [ext_resource type="Texture2D" uid="uid://blisvawibrpqs" path="res://assets/lights/point_light_gradient.tres" id="4_02tqw"]
 [ext_resource type="Texture2D" uid="uid://2wc18y0njiek" path="res://assets/artifacts/old_artifacts/artifact_item_purpleguy_small.png" id="4_8qunf"]
-[ext_resource type="Script" uid="uid://b7hfbba5ngw1u" path="res://game_objects/artifact_float.gd" id="4_rs14i"]
+[ext_resource type="Script" path="res://game_objects/artifact_float.gd" id="4_rs14i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_32u3t"]
 size = Vector2(64, 88)

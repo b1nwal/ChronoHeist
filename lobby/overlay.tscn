@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://bfr37ysnpu3aq"]
+
+[ext_resource type="Texture2D" uid="uid://bq63ry868vajp" path="res://assets/erin_npc/dialogue_box.png" id="1_ld6yq"]
+[ext_resource type="FontFile" uid="uid://6ind2jrich3v" path="res://font/press_start_2P.ttf" id="2_vythx"]
+[ext_resource type="Texture2D" uid="uid://c8ivhwypvhe51" path="res://assets/erin_npc/erin_handler_sprite.png" id="3_h7gh4"]
+[ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="3_vythx"]
+
+[node name="Overlay" type="CanvasLayer"]
+
+[node name="DialogBox" type="Sprite2D" parent="."]
+visible = false
+z_index = 1
+position = Vector2(732, 839)
+scale = Vector2(3.58547, 3.58547)
+texture = ExtResource("1_ld6yq")
+
+[node name="ErinLabelTemp" type="Label" parent="DialogBox"]
+offset_left = -161.206
+offset_top = -54.1073
+offset_right = -95.2062
+offset_bottom = -31.1073
+scale = Vector2(0.937741, 0.788033)
+theme_override_fonts/font = ExtResource("2_vythx")
+theme_override_font_sizes/font_size = 17
+text = "Erin Handler"
+clip_text = true
+
+[node name="Continue" type="Label" parent="DialogBox"]
+offset_left = 73.6305
+offset_top = 27.0536
+offset_right = 161.631
+offset_bottom = 50.0536
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_vythx")
+theme_override_font_sizes/font_size = 15
+text = "E to Continue.."
+
+[node name="Dialog" type="Label" parent="DialogBox"]
+offset_left = -163.0
+offset_top = -20.0
+offset_right = 161.0
+offset_bottom = 21.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+
+[node name="ErinOverlay" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1015, 540)
+texture = ExtResource("3_h7gh4")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=4 uid="uid://7elayt2y1mgn"]
+[gd_scene load_steps=44 format=4 uid="uid://7elayt2y1mgn"]
 
 [ext_resource type="Script" uid="uid://dn1d50r54uxxv" path="res://players/player.gd" id="2_mnguq"]
 [ext_resource type="PackedScene" uid="uid://bw4aphjyapcqh" path="res://players/player.tscn" id="2_uj4ub"]
@@ -13,6 +13,10 @@
 [ext_resource type="Material" uid="uid://cvl3qybnscwsc" path="res://lobby/neonsignshader.tres" id="9_0vncl"]
 [ext_resource type="FontFile" uid="uid://c02uvtj0ncjfu" path="res://font/gbb__.ttf" id="9_8367x"]
 [ext_resource type="PackedScene" uid="uid://hwe75gv62fnh" path="res://story_maps/museum.tscn" id="10_8v3m6"]
+[ext_resource type="PackedScene" uid="uid://bfr37ysnpu3aq" path="res://lobby/overlay.tscn" id="11_ll57n"]
+[ext_resource type="PackedScene" uid="uid://3ig171nxqqdq" path="res://lobby/erin_npc/ErinHandler.tscn" id="11_umcci"]
+[ext_resource type="Script" uid="uid://dyus23uw88k4v" path="res://lobby/overlay.gd" id="12_6qrbc"]
+[ext_resource type="Script" uid="uid://dyhtx3cs47c2b" path="res://lobby/erin_npc/erin_npc.gd" id="12_i7p00"]
 
 [sub_resource type="Environment" id="Environment_8v3m6"]
 background_mode = 3
@@ -261,6 +265,9 @@ size = Vector2(10.5002, 923.25)
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dk04u"]
 polygon = PackedVector2Array(1194, 1715, 1196, 1394, 1208, 1395, 1206, 1703, 2112, 1705, 2112, 814, 1206, 809, 1206, 1391, 1195, 1394, 1195, 799, 2123, 801, 2125, 1714)
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_6qrbc"]
+light_mode = 1
+
 [node name="Lobby" type="Node2D"]
 script = ExtResource("6_4veey")
 
@@ -387,6 +394,14 @@ tab_size = 0
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
+[node name="Overlay" parent="." instance=ExtResource("11_ll57n")]
+script = ExtResource("12_6qrbc")
+
+[node name="ErinHandler" parent="." groups=["interactable"] instance=ExtResource("11_umcci")]
+material = SubResource("CanvasItemMaterial_6qrbc")
+position = Vector2(750, 666)
+script = ExtResource("12_i7p00")
+
 [node name="LevelSelect" type="Node2D" parent="."]
 position = Vector2(-501, -673)
 
@@ -401,3 +416,5 @@ z_index = 1
 position = Vector2(1502, 1157)
 metadata/scene = ExtResource("10_8v3m6")
 metadata/name = "Museum"
+
+[connection signal="dialog" from="ErinHandler" to="Overlay" method="_on_erin_handler_dialog"]
